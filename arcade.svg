@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330" role="img">
-<title>112 contributions from 2025-12-21 to 2026-12-20</title>
+<title>113 contributions from 2025-12-21 to 2026-12-20</title>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#ccc9eb;font-weight:500;font-size:16px}</style>
 <defs>
 <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#251839"/><stop offset="1" stop-color="#131932"/></linearGradient>
@@ -404,7 +404,7 @@
 <use href="#cell" x="764" y="183" fill="#323454"/>
 <use href="#cell" x="764" y="201" fill="#323454"/>
 <use href="#cell" x="764" y="219" fill="#323454"/>
-<use href="#cell" x="764" y="219" fill="#2d929b"><title>2026-09-30 · 3</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7222222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#cell" x="764" y="219" fill="#385e81"><title>2026-09-30 · 3</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7222222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="764" y="237" fill="#323454"/>
 <use href="#cell" x="764" y="237" fill="#9ef6c7"><title>2026-10-01 · 10</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7129630;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="764" y="255" fill="#323454"/>
@@ -493,7 +493,7 @@
 <use href="#cell" x="962" y="273" fill="#323454"/>
 <use href="#cell" x="962" y="273" fill="#385e81"><title>2026-12-19 · 2</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9074074;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="980" y="165" fill="#323454"/>
-<use href="#cell" x="980" y="165" fill="#9ef6c7"><title>2026-12-20 · 11</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9722222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#cell" x="980" y="165" fill="#9ef6c7"><title>2026-12-20 · 12</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9722222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <g clip-path="url(#board)">
 <g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.52500s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(0.640)">
