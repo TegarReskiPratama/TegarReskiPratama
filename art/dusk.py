@@ -421,7 +421,7 @@ def render_frames():
         yield screen
 
 
-def export(frames, slug, scale=2, delay=100):
+def export(frames, slug, scale=2, delay=100, still=0):
     ASSETS.mkdir(exist_ok=True)
     palette = {}
     result=[]
@@ -439,10 +439,10 @@ def export(frames, slug, scale=2, delay=100):
     for image in result:
         image.putpalette(colors)
     print(slug, len(result), "frames,", len(palette), "colors")
-    result[0].save(ASSETS/(slug+".png"),optimize=True)
+    result[still].save(ASSETS/(slug+".png"),optimize=True)
     result[0].save(ASSETS/(slug+".gif"),save_all=True,append_images=result[1:],
-                   duration=delay,loop=0,disposal=1,optimize=False)
+                   duration=delay,loop=0,disposal=1,optimize=True)
 
 
 if __name__=="__main__":
-    export(render_frames(),"dusk")
+    export(render_frames(),"dusk",still=49)

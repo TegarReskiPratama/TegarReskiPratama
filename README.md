@@ -5,6 +5,17 @@
 
 I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Malang and build machine learning tools.
 
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal.png"><img src="./assets/terminal.gif" width="24" height="24" align="absmiddle" alt=""></picture> &nbsp;Languages &amp; tools</h3>
+
+<picture>
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/stack-compact-still.svg">
+  <source media="(max-width: 690px)" srcset="./assets/stack-compact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-still.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Languages and web — Python, C++, JavaScript, SQL, HTML5, CSS3. Machine learning — PyTorch, TensorFlow, scikit-learn, BERT, ONNX, XGBoost. Data and apps — NumPy, pandas, DuckDB, FastAPI, Flask, Streamlit. Developer tools — VS Code, Git, Jupyter, Colab, Docker, GitHub Actions.">
+</picture>
+
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/folder.png"><img src="./assets/folder.gif" width="24" height="24" align="absmiddle" alt=""></picture> &nbsp;Selected projects</h3>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -28,11 +39,33 @@ I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Mal
       <a href="https://dermalens-umm.streamlit.app/"><strong>Live demo</strong></a> · <a href="https://github.com/TegarReskiPratama/dermalens-convnext-xai">Code</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/TegarReskiPratama/soft-sensor-flotasi-lstm"><picture>
+        <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/flotation-compact.png">
+        <source media="(max-width: 690px)" srcset="./assets/flotation-compact.gif">
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/flotation.png">
+        <img src="./assets/flotation.gif" width="100%" alt="Flotation · Silica forecasting">
+      </picture></a>
+      <p>Can six hours of sensor data predict silica levels an hour ahead?</p>
+      <a href="https://github.com/TegarReskiPratama/soft-sensor-flotasi-lstm#hasil-dan-reproduksibilitas"><strong>Results</strong></a> · <a href="https://github.com/TegarReskiPratama/soft-sensor-flotasi-lstm">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/TegarReskiPratama/Penalaran-Komputer-CBR"><picture>
+        <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/cases-compact.png">
+        <source media="(max-width: 690px)" srcset="./assets/cases-compact.gif">
+        <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cases.png">
+        <img src="./assets/cases.gif" width="100%" alt="Case Files · Indonesian case retrieval">
+      </picture></a>
+      <p>Find similar Indonesian mining cases using BERT embeddings.</p>
+      <a href="https://github.com/TegarReskiPratama/Penalaran-Komputer-CBR#hasil-evaluasi"><strong>Results</strong></a> · <a href="https://github.com/TegarReskiPratama/Penalaran-Komputer-CBR">Code</a>
+    </td>
+  </tr>
 </table>
 
-**More projects**
-
-- [Flotation forecasting](https://github.com/TegarReskiPratama/soft-sensor-flotasi-lstm) · Can six hours of sensor readings predict silica concentration an hour ahead?
-- [Indonesian case retrieval](https://github.com/TegarReskiPratama/Penalaran-Komputer-CBR) · Search Indonesian mining cases with BERT embeddings.
-
-`Python` &nbsp; `PyTorch` &nbsp; `scikit-learn` &nbsp; `FastAPI` &nbsp; `Flask` &nbsp; `Streamlit`
+<picture>
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/malang-compact.png">
+  <source media="(max-width: 690px)" srcset="./assets/malang-compact.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/malang.png">
+  <img src="./assets/malang.gif" width="100%" alt="A cat chases a firefly past a coffee shop on a rainy night in Malang.">
+</picture>

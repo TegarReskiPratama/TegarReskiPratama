@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="472" viewBox="0 0 1024 472" role="img">
+<title>Languages, machine learning, data and development tools</title>
+<style>
+text{font-family:'Segoe UI',Arial,sans-serif;fill:#f9f5ff}
+.name{font-size:16px;font-weight:600}
+.route{font-weight:700;font-size:19px}
+.id{font-family:monospace;font-size:19px;fill:#16142f;font-weight:bold}
+</style>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2=".68">
+<stop stop-color="#2c1d4e"/><stop offset=".48" stop-color="#191732"/><stop offset="1" stop-color="#11243f"/>
+</linearGradient>
+<pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 1H2" stroke="#c1aff3" opacity=".115" stroke-width="2"/></pattern>
+<clipPath id="track"><rect width="815" height="14" y="-7"/></clipPath>
+<path id="star" d="M-4 0H4M0 -4V4" stroke="#ffe2ae" stroke-width="1.5"/>
+</defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect x="20" y="53" rx="8" width="32" height="32" fill="#ffb489"/>
+<text x="36" y="75" class="id" text-anchor="middle">A</text>
+<text x="65" y="66" class="route" style="fill:#ffb489">Languages</text>
+<text x="65" y="89" class="route" style="fill:#ffb489">&amp; web</text>
+<g transform="translate(195 87)" fill="#ffb489">
+<path d="M0 0H815" stroke="#ffb489" stroke-width="3" opacity=".35"/>
+<g clip-path="url(#track)"><g transform="">
+<g class="runner" style="--start:-0.61s;--span:875px">
+<path d="M-59 0H-37" stroke="#ffb489" opacity=".25" stroke-width="3"/>
+<rect x="-34" y="-2" width="22" height="4" opacity=".68"/>
+<rect x="-10" y="-3" width="19" height="6" rx="2"/>
+<rect x="1" y="-2" width="7" height="4" fill="#fff6d8"/>
+</g></g></g></g>
+<g transform="translate(263 87)" style="--arrival:-7.25s;--offset:-2.79s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Python</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M11 13V8Q11 3 16 3H30Q35 3 35 9V18Q35 23 30 23H17Q9 23 9 30V34H7Q2 34 2 27V21Q2 15 8 15H24V13Z" fill="#55abea"/>
+      <path d="M11 13V8Q11 3 16 3H30Q35 3 35 9V18Q35 23 30 23H17Q9 23 9 30V34H7Q2 34 2 27V21Q2 15 8 15H24V13Z" fill="#ffd356" transform="rotate(180 24 24)"/>
+      <g class="blink"><circle cx="17" cy="8" r="1.9" fill="#181535"/><circle cx="31" cy="40" r="1.9" fill="#181535"/></g></g></g>
+</g>
+<g transform="translate(399 87)" style="--arrival:-6.13s;--offset:-2.18s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">C++</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M24 1L45 13V35L24 47L3 35V13Z" fill="#6daaf3"/>
+      <path d="M3 35L24 23L45 35L24 47Z" fill="#2865c1"/>
+      <path d="M45 13V35L24 23Z" fill="#19458f"/>
+      <path d="M33 17A12 12 0 1 0 33 31" fill="none" stroke="white" stroke-width="6"/>
+      <path class="glint" d="M28 24H35M31.5 20.5V27.5M37 24H44M40.5 20.5V27.5" stroke="white" stroke-width="2"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.18s" x="439" y="39"/>
+<g transform="translate(535 87)" style="--arrival:-5.01s;--offset:-0.53s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">JavaScript</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <rect x="4" y="4" width="40" height="40" rx="4" fill="#ffe05e"/>
+      <path d="M22 21V33Q22 40 14 37L12 34M38 25Q36 20 30 23Q25 27 33 30Q41 33 37 37Q31 41 27 35"
+            fill="none" stroke="#211536" stroke-width="3.6"/>
+      <path d="M9 11H20" stroke="#261742" stroke-width="3" class="cursor"/></g></g>
+</g>
+<g transform="translate(670 87)" style="--arrival:-3.90s;--offset:-2.4s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">SQL</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M6 11V37C6 48 42 48 42 37V11" fill="#5074d4"/>
+      <path d="M26 15V44Q42 43 42 37V11Z" fill="#3851a1"/>
+      <ellipse cx="24" cy="11" rx="18" ry="7.5" fill="#6fe2f4"/>
+      <path d="M6 21C6 31 42 31 42 21M6 30C6 40 42 40 42 30" fill="none" stroke="#8bebff" stroke-width="2.5"/>
+      <g class="glint"><circle cx="35" cy="21" r="1.8" fill="#ffe89e"/><circle cx="35" cy="30" r="1.8" fill="#ffe89e"/><circle cx="35" cy="39" r="1.8" fill="#ffe89e"/></g></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.4s" x="710" y="39"/>
+<g transform="translate(806 87)" style="--arrival:-2.78s;--offset:-1.3s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">HTML5</text>
+<g transform="translate(-24 -60)"><g class="float">
+    <path d="M5 3H43L39 40L24 45L9 40Z" fill="#ed582d"/>
+    <path d="M24 6H39L36 38L24 42Z" fill="#ff8546"/>
+    <path d="M12 10H36L35 15H18L19 21H35L33 35L24 38L15 35L14 28H19L20 31L24 33L29 31L30 26H14Z" fill="#fff5ec"/>
+    <path class="glint" d="M12 5H26" stroke="#fff" stroke-width="2"/>
+    </g></g>
+</g>
+<g transform="translate(942 87)" style="--arrival:-1.66s;--offset:-2.24s">
+<circle r="6" fill="#191730" stroke="#ffb489" stroke-width="2.6"/>
+<circle r="2" fill="#ffb489"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#ffb489" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">CSS3</text>
+<g transform="translate(-24 -60)"><g class="float">
+    <path d="M5 3H43L39 40L24 45L9 40Z" fill="#2f74db"/>
+    <path d="M24 6H39L36 38L24 42Z" fill="#45b7ff"/>
+    <path d="M12 10H36L33 35L24 38L15 35L14 28H19L20 31L24 33L29 31L30 25H18L17 20H30L31 15H13Z" fill="#fff5ec"/>
+    <path class="glint" d="M12 5H26" stroke="#fff" stroke-width="2"/>
+    </g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.24s" x="982" y="39"/>
+<path d="M16 125H1008" stroke="#bcaee2" opacity=".13"/>
+<rect x="20" y="164" rx="8" width="32" height="32" fill="#bc9bff"/>
+<text x="36" y="186" class="id" text-anchor="middle">B</text>
+<text x="65" y="177" class="route" style="fill:#bc9bff">Machine</text>
+<text x="65" y="200" class="route" style="fill:#bc9bff">learning</text>
+<g transform="translate(195 198)" fill="#bc9bff">
+<path d="M0 0H815" stroke="#bc9bff" stroke-width="3" opacity=".35"/>
+<g clip-path="url(#track)"><g transform="translate(815,0) scale(-1,1)">
+<g class="runner" style="--start:-2.45s;--span:875px">
+<path d="M-59 0H-37" stroke="#bc9bff" opacity=".25" stroke-width="3"/>
+<rect x="-34" y="-2" width="22" height="4" opacity=".68"/>
+<rect x="-10" y="-3" width="19" height="6" rx="2"/>
+<rect x="1" y="-2" width="7" height="4" fill="#fff6d8"/>
+</g></g></g></g>
+<g transform="translate(263 198)" style="--arrival:-3.50s;--offset:-1.02s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">PyTorch</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M24 3V11L14 21A13 13 0 1 0 34 21L38 17A18.5 18.5 0 1 1 10 17Z" fill="#ff704e"/>
+      <circle cx="33" cy="11" r="3.6" fill="#ff9665" class="rise"/>
+      <path class="glint" d="M9 29Q11 39 21 42" fill="none" stroke="#ffd48a" stroke-width="2"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-1.02s" x="303" y="150"/>
+<g transform="translate(399 198)" style="--arrival:-4.62s;--offset:-2.55s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">TensorFlow</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path fill="#ffb538" d="M3 14L23 3L44 14V24L28 15V43L23 46L18 43V15L3 24Z"/>
+      <path fill="#ff8631" d="M23 3L44 14V24L28 15V43L23 46Z"/>
+      <path fill="#ff6727" d="M28 20L38 26V36L28 30Z"/>
+      <path class="glint" d="M4 14L23 4L42 14" fill="none" stroke="#ffe89f" stroke-width="2"/></g></g>
+</g>
+<g transform="translate(535 198)" style="--arrival:-5.74s;--offset:-2.73s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">scikit-learn</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <ellipse cx="13" cy="29" rx="11" ry="15" transform="rotate(-38 13 29)" fill="#57c5e4"/>
+      <ellipse cx="30" cy="21" rx="13" ry="20" transform="rotate(42 30 21)" fill="#ffad49"/>
+      <path d="M7 37L16 27L24 30L38 13" fill="none" stroke="#241934" stroke-width="3"/>
+      <g class="glint"><circle cx="7" cy="37" r="2.9" fill="#fff8da"/><circle cx="16" cy="27" r="2.9" fill="#fff8da"/><circle cx="24" cy="30" r="2.9" fill="#fff8da"/><circle cx="38" cy="13" r="2.9" fill="#fff8da"/></g></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.73s" x="575" y="150"/>
+<g transform="translate(670 198)" style="--arrival:-6.85s;--offset:-2.79s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">BERT</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M24 6V14M4 21H44V32H4Z" stroke="#8185ff" stroke-width="4"/>
+      <circle cx="24" cy="6" r="3.5" fill="#ffbda1" class="glint"/>
+      <rect x="6" y="11" width="36" height="31" rx="7" fill="#a9a3ff"/>
+      <rect x="10" y="16" width="28" height="19" rx="5" fill="#272152"/>
+      <path class="blink" d="M18 22V29M30 22V29" stroke="#83ffee" stroke-width="4"/>
+      <path d="M20 38H28" stroke="#44306e" stroke-width="2"/></g></g>
+</g>
+<g transform="translate(806 198)" style="--arrival:-7.97s;--offset:-1.98s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">ONNX</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <g class="spin" fill="none" stroke="#bcddff" stroke-width="2">
+        <circle cx="24" cy="24" r="19"/>
+        <path d="M24 5L41 33H7ZM24 43L7 15H41Z"/>
+        <circle cx="24" cy="5" r="2.5" fill="#8dc1ff"/><circle cx="41" cy="33" r="2.5" fill="#8dc1ff"/><circle cx="7" cy="33" r="2.5" fill="#8dc1ff"/><circle cx="24" cy="43" r="2.5" fill="#8dc1ff"/><circle cx="7" cy="15" r="2.5" fill="#8dc1ff"/><circle cx="41" cy="15" r="2.5" fill="#8dc1ff"/></g></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-1.98s" x="846" y="150"/>
+<g transform="translate(942 198)" style="--arrival:-9.09s;--offset:-1.57s">
+<circle r="6" fill="#191730" stroke="#bc9bff" stroke-width="2.6"/>
+<circle r="2" fill="#bc9bff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#bc9bff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">XGBoost</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M24 9V16H11V26M24 16H37V26M11 24V32H4V40M11 32H18V40M37 24V32H30V40M37 32H44V40"
+       stroke="#56b9af" stroke-width="3" fill="none"/>
+       <circle cx="24" cy="8" r="6" fill="#ffc984"/><circle cx="11" cy="23" r="5" fill="#62dbac"/><circle cx="37" cy="23" r="5" fill="#62dbac"/><g class="glint"><circle cx="4" cy="40" r="3.8" fill="#acffce"/><circle cx="18" cy="40" r="3.8" fill="#acffce"/><circle cx="30" cy="40" r="3.8" fill="#acffce"/><circle cx="44" cy="40" r="3.8" fill="#acffce"/></g></g></g>
+</g>
+<path d="M16 236H1008" stroke="#bcaee2" opacity=".13"/>
+<rect x="20" y="275" rx="8" width="32" height="32" fill="#58e0cc"/>
+<text x="36" y="297" class="id" text-anchor="middle">C</text>
+<text x="65" y="297" class="route" style="fill:#58e0cc">Data &amp; apps</text>
+<g transform="translate(195 309)" fill="#58e0cc">
+<path d="M0 0H815" stroke="#58e0cc" stroke-width="3" opacity=".35"/>
+<g clip-path="url(#track)"><g transform="">
+<g class="runner" style="--start:-4.29s;--span:875px">
+<path d="M-59 0H-37" stroke="#58e0cc" opacity=".25" stroke-width="3"/>
+<rect x="-34" y="-2" width="22" height="4" opacity=".68"/>
+<rect x="-10" y="-3" width="19" height="6" rx="2"/>
+<rect x="1" y="-2" width="7" height="4" fill="#fff6d8"/>
+</g></g></g></g>
+<g transform="translate(263 309)" style="--arrival:-10.93s;--offset:-2.05s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">NumPy</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M3 13L24 2L45 13L24 24Z" fill="#71cdf5"/>
+      <path d="M3 13L24 24V46L3 34Z" fill="#4479c1"/>
+      <path d="M45 13L24 24V46L45 34Z" fill="#52acd9"/>
+      <path d="M24 46V24L3 13M24 24L45 13M13 7L34.5 18.5V40M35 7L13.5 18.5V40M3 23L24 35L45 23" stroke="#1b2149" stroke-width="2.6" fill="none"/>
+      <path class="glint" d="M14 7.5L24 2L34 7.5L24 12.5Z" fill="#cefcff"/></g></g>
+</g>
+<g transform="translate(399 309)" style="--arrival:-9.81s;--offset:-1.89s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">pandas</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M9 11V35M39 13V37" stroke="#918bff" stroke-width="5"/>
+      <path d="M19 3V20M19 29V40M29 8V19M29 28V45" stroke="#dedaff" stroke-width="6"/>
+      <path class="glint" d="M19 22V27" stroke="#ffda55" stroke-width="6"/>
+      <path class="glint late" d="M29 21V26" stroke="#ff759a" stroke-width="6"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-1.89s" x="439" y="261"/>
+<g transform="translate(535 309)" style="--arrival:-8.69s;--offset:-1.78s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">DuckDB</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <circle cx="24" cy="24" r="22" fill="#0d0b1e" stroke="#625777" stroke-width="1.5"/>
+      <circle cx="19" cy="24" r="12" fill="#ffdc49"/>
+      <rect class="glint" x="33" y="19" width="10" height="10" rx="4" fill="#ffdc49"/></g></g>
+</g>
+<g transform="translate(670 309)" style="--arrival:-7.58s;--offset:-2.9s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">FastAPI</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <circle cx="24" cy="24" r="21" fill="#16baa3"/>
+      <path class="bolt" d="M28 5L11 27H22L19 43L37 19H26Z" fill="#e8fff9"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.9s" x="710" y="261"/>
+<g transform="translate(806 309)" style="--arrival:-6.46s;--offset:-1.72s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Flask</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M17 7H31M20 8V21L7 39L9 42H39L41 39L28 21V8" fill="none" stroke="#dce5ff" stroke-width="3"/>
+      <path d="M18 28Q22 25 30 28L37 39H11Z" fill="#9c7eff"/>
+      <g class="rise"><circle cx="24" cy="15" r="2" fill="#e3bbff"/><circle cx="21" cy="27" r="2" fill="#e3bbff"/><circle cx="28" cy="32" r="2" fill="#e3bbff"/></g></g></g>
+</g>
+<g transform="translate(942 309)" style="--arrival:-5.34s;--offset:-0.62s">
+<circle r="6" fill="#191730" stroke="#58e0cc" stroke-width="2.6"/>
+<circle r="2" fill="#58e0cc"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#58e0cc" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Streamlit</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M4 15L24 25L44 15L36 37H12Z" fill="#ff6e60"/>
+      <path d="M12 37L24 9L36 37Z" fill="#ffa66b"/>
+      <path d="M4 15L36 37H12Z" fill="#ff435c"/>
+      <path class="glint" d="M44 15L12 37H36Z" fill="#ff294a"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-0.62s" x="982" y="261"/>
+<path d="M16 347H1008" stroke="#bcaee2" opacity=".13"/>
+<rect x="20" y="386" rx="8" width="32" height="32" fill="#7bbcff"/>
+<text x="36" y="408" class="id" text-anchor="middle">D</text>
+<text x="65" y="408" class="route" style="fill:#7bbcff">Dev tools</text>
+<g transform="translate(195 420)" fill="#7bbcff">
+<path d="M0 0H815" stroke="#7bbcff" stroke-width="3" opacity=".35"/>
+<g clip-path="url(#track)"><g transform="translate(815,0) scale(-1,1)">
+<g class="runner" style="--start:-6.130000000000001s;--span:875px">
+<path d="M-59 0H-37" stroke="#7bbcff" opacity=".25" stroke-width="3"/>
+<rect x="-34" y="-2" width="22" height="4" opacity=".68"/>
+<rect x="-10" y="-3" width="19" height="6" rx="2"/>
+<rect x="1" y="-2" width="7" height="4" fill="#fff6d8"/>
+</g></g></g></g>
+<g transform="translate(263 420)" style="--arrival:-7.18s;--offset:-2.11s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">VS Code</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M4 15L9 11L32 29V5L43 9V39L32 44L9 22Z" fill="#48aeef"/>
+      <path d="M4 33L9 37L38 13L32 5L4 33Z" fill="#2687da"/>
+      <path d="M32 5L43 9V39L32 44Z" fill="#63cbfa"/>
+      <path d="M9 17L2 24L9 31" stroke="#b1f3ff" stroke-width="2" fill="none" class="glint"/></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.11s" x="303" y="372"/>
+<g transform="translate(399 420)" style="--arrival:-8.30s;--offset:-2.93s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Git</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M2 24L24 2L46 24L24 46Z" fill="#ff694d"/>
+      <path d="M16 10L34 28M23 17V35" stroke="#21173e" stroke-width="3.5" fill="none"/><circle cx="23" cy="17" r="4" fill="#21173e"/><circle cx="23" cy="34" r="4" fill="#21173e"/><circle cx="34" cy="28" r="4" fill="#21173e"/>
+      <circle cx="34" cy="28" r="2" fill="#ffefb4" class="glint"/></g></g>
+</g>
+<g transform="translate(535 420)" style="--arrival:-9.42s;--offset:-2.38s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Jupyter</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M5 20C7 2 41 2 43 20C34 10 14 10 5 20ZM5 28C7 46 41 46 43 28C34 38 14 38 5 28Z" fill="#ff9134"/>
+      <g class="spin"><circle cx="7" cy="10" r="3" fill="#d6dbf4"/><circle cx="35" cy="6" r="3" fill="#d6dbf4"/><circle cx="14" cy="42" r="3" fill="#d6dbf4"/></g></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-2.38s" x="575" y="372"/>
+<g transform="translate(670 420)" style="--arrival:-10.53s;--offset:-0.92s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Colab</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <path d="M22 15A12 12 0 1 0 22 33" fill="none" stroke="#ffb622" stroke-width="6.5"/>
+      <circle cx="32" cy="24" r="12" fill="none" stroke="#ff8d17" stroke-width="6.5"/>
+      <path d="M24 15A12 12 0 0 1 41 32M7 33A12 12 0 0 1 8 14" fill="none" stroke="#ffda55" stroke-width="6.5" class="glint"/></g></g>
+</g>
+<g transform="translate(806 420)" style="--arrival:-11.65s;--offset:-1.44s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:16px">Docker</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <g class="rise"><rect x="4" y="19" width="6" height="6" fill="#56cbfd"/><rect x="11" y="19" width="6" height="6" fill="#56cbfd"/><rect x="18" y="19" width="6" height="6" fill="#56cbfd"/><rect x="25" y="19" width="6" height="6" fill="#56cbfd"/><rect x="32" y="19" width="6" height="6" fill="#56cbfd"/><rect x="11" y="12" width="6" height="6" fill="#56cbfd"/><rect x="18" y="12" width="6" height="6" fill="#56cbfd"/><rect x="25" y="12" width="6" height="6" fill="#56cbfd"/><rect x="25" y="5" width="6" height="6" fill="#56cbfd"/>
+      <path d="M2 26H37L40 23L46 24L42 29H39Q34 43 16 41Q4 40 2 26" fill="#2986eb"/>
+      <path d="M5 31Q21 35 34 32Q25 43 13 39Z" fill="#60bbff"/></g></g></g>
+</g>
+<use href="#star" class="glint" style="--offset:-1.44s" x="846" y="372"/>
+<g transform="translate(942 420)" style="--arrival:-12.77s;--offset:-3.16s">
+<circle r="6" fill="#191730" stroke="#7bbcff" stroke-width="2.6"/>
+<circle r="2" fill="#7bbcff"/>
+<g class="beacon" opacity="0"><circle r="12" fill="#7bbcff" opacity=".28"/><circle r="5" fill="#fff5dd"/></g>
+<text text-anchor="middle" y="24" class="name" style="font-size:15px">GitHub Actions</text>
+<g transform="translate(-24 -60)"><g class="float">
+      <circle cx="13" cy="14" r="10" fill="none" stroke="#70baff" stroke-width="3"/>
+      <path d="M11 9L18 14L11 19Z" fill="#c0eeff"/>
+      <path d="M13 24V31Q13 36 19 36H26M24 14H30" stroke="#70baff" stroke-width="3" fill="none"/>
+      <circle cx="35" cy="36" r="8" fill="#4ad6ae"/>
+      <circle cx="38" cy="14" r="7" fill="#61afff"/>
+      <path d="M31 36L34 39L40 33M35 14L37 16L41 12" fill="none" class="glint" stroke="#172541" stroke-width="2.4"/></g></g>
+</g>
+</svg>
