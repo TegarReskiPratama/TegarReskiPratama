@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="340" viewBox="0 0 1024 340" role="img">
+<title>Malang, East Java, Indonesia</title>
+
+<defs>
+
+<linearGradient id="ocean" x2=".75" y2="1">
+  <stop stop-color="#2e1e52"/><stop offset=".5" stop-color="#12203f"/>
+  <stop offset="1" stop-color="#1a2e51"/>
+</linearGradient>
+<radialGradient id="sun">
+  <stop stop-color="#ffb359" stop-opacity=".45"/><stop offset="1" stop-color="#ff7559" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="forest" x2=".3" y2="1">
+  <stop stop-color="#73e4b6"/><stop offset=".5" stop-color="#32b3a4"/>
+  <stop offset="1" stop-color="#2887a1"/>
+</linearGradient>
+<pattern id="trees" width="24" height="15" patternUnits="userSpaceOnUse">
+  <path fill="#126583" opacity=".64" d="M3 2h1v1h1v1H2V3h1zM11 7h1v1h1v2h-3V8h1zM21 3h2v1h-2zM17 12h1v1h-1zM5 13h2v1H5z"/>
+  <path fill="#bbf6ab" opacity=".5" d="M3 1h1v1H3zM11 6h1v1h-1zM17 8h2v1h-2zM7 4h2v1H7zM2 9h2v1H2zM19 1h1v1h-1z"/>
+</pattern>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+  <path d="M0 28V0H28" fill="none" stroke="#83b4e3" stroke-width=".5" opacity=".31"/>
+  <path d="M0 0H1V1H0zM27 0h1v1h-1zM0 27h1v1H0zM27 27h1v1h-1z" fill="#93beea" opacity=".26"/>
+</pattern>
+<pattern id="ripples" width="93" height="54" patternUnits="userSpaceOnUse">
+  <path class="wave" fill="#75c5d2" opacity=".4" d="M8 13h3v-1h3v1h3v1H8zM52 18h2v1h-2zM37 37h4v-1h3v1h3v1H37zM72 45h2v1h-2z"/>
+  <path class="wave" style="animation-delay:-2s" fill="#9b99f7" opacity=".4" d="M26 9h3v1h-3zM65 26h2v-1h4v1h2v1h-8zM12 45h4v1h-4zM85 7h3v1h-3z"/>
+</pattern>
+<path id="star" d="M0 -5v10M-4 0h8" stroke="#ffe6af" stroke-width="1.3"/>
+<g id="peak">
+  <path fill="#165974" d="M-6 1h1v-2h2v-2h1v-2h2v2h2v2h1v-1h2v2h1v1h1v1H-6z"/>
+  <path fill="#52cab3" d="M-5 0h1v-1h1v-2h2v3zM1 1h2v-2h1v2z"/>
+  <path fill="#cbffe3" d="M-3 -2h1v-2h1v-1h1v1h1v2h-2v1h-2zM3 -2h1v1H3z"/>
+</g>
+
+<path id="land" d="M15 5h-8v-1h-1v-1h-4v4h1v2h1v1h1v1h1v1h1v1h2v2h1v1h3v1h1v1h1v1h1v2h1v1h1v1h1v3h2v1h2v1h2v1h1v2h1v4h1v3h1v2h1v1h2v1h1v1h1v2h1v1h1v1h1v2h1v2h1v2h1v2h1v3h1v2h1v1h1v1h1v1h1v2h2v1h1v1h1v1h1v2h1v1h1v1h1v1h2v1h1v1h2v1h1v1h2v1h1v2h1v1h1v1h1v1h2v-1h-1v-1h2v1h3v-1h1v1h1v1h1v-1h1v-16h1v-3h-1v-2h-1v-1h-1v-1h-2v-1h-1v1h-2v1h-2v-1h1v-1h1v-2h-2v-2h-1v-5h-4v-1h-2v-1h-1v-2h2v-1h-2v-1h1v-1h1v-2h-1v-1h-1v-1h-1v1h-2v-3h-1v-1h1v-1h-2v1h-2v1h-1v-1h-1v-3h-1v-1h-2v-4h-1v1h-1v1h-1v-2h-1v-1h-2v2h-1v-1h-2v-2h-1v-1h-1v-1h-1v-2h-1v-1h-1v-1h-2v-1h-1v-1h-2v-1h-2v-2h-3v-3h-1v-1h-1v-2h-1v-1h-1v-1h-1v-1h-2v1h-1zM56 40h-1v-1h1zM52 36h2v1h-2zM8 23h-1v-1h-2v1h1v1h2zM8 25h2v-1h-2zM15 26v1h1v-1zM16 27v1h1v-1zM17 34v2h1v1h1v1h1v-4h-1v-1h-1v-1h-1v-1h-1v1h-1v1h1v1zM24 42h-1v1h1zM24 43v2h1v-2zM23 45v1h1v-1zM27 52v2h3v-1h-1v-2h-1v-2h-2v1h-1v1h1v1zM32 58h1v-2h-1zM36 63h1v2h1v-3h-1v-1h-1v-1h-1v2h1zM50 31v1h2v-1zM52 35v-2h-1v2zM50 79v1h1v-1zM58 34v1h1v-1zM56 35v1h1v-1zM58 36v1h1v-1zM57 37v1h1v-1zM63 34v1h1v-1zM68 34h-3v1h1v1h1v-1h1zM66 44h3v-1h-1v-2h-1v2h-1zM65 46h2v-1h-2zM78 19v1h1v-1zM75 21v1h1v-1zM71 56h1v1h4v2h1v1h-1v1h1v1h2v1h2v-1h1v-2h-1v-1h-2v-2h-1v-3h-1v-1h-4v2h-2zM74 89h-2v1h6v1h3v1h-1v2h7v1h2v1h4v1h1v-1h9v1h3v1h2v1h3v1h11v1h3v-1h4v1h2v1h4v1h2v-1h-1v-2h1v1h3v1h1v2h1v-2h2v-1h1v-1h-1v-1h-8v-3h-2v-1h-1v1h-7v-1h-1v-2h-1v-1h-1v-2h-5v-1h-5v-1h-1v-1h-2v2h-1v1h-1v1h-1v-1h-11v-1h-1v-2h-1v-1h-5v-1h-2v-1h-2v-1h-1v2h-2v-1h-4v-1h-1v1h-1v3h-1v1h-1zM71 88v1h1v-1zM94 14h-1v-1h-2v2h2v1h1zM97 35v4h1v1h1v1h1v1h-1v4h2v1h-1v1h2v1h-1v2h2v-2h1v1h1v6h1v5h1v2h1v-1h1v1h9v4h1v-1h1v-1h2v1h2v-1h1v-1h1v-1h1v1h1v1h1v-1h1v2h3v-1h1v1h3v5h2v-1h2v-1h3v-1h2v-1h1v3h2v-3h1v-1h-1v-1h-1v-2h1v-1h1v-2h1v-3h-1v-4h1v-1h1v-2h1v1h1v-1h1v-1h1v-1h2v-3h-1v-3h1v-4h1v-1h1v-1h1v-1h1v1h6v-1h-1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v-2h1v-2h-1v-2h-1v-1h-1v-2h-2v-1h1v-1h-1v-1h1v-1h1v1h1v-2h-1v-1h-1v-2h-6v-1h-1v1h-1v-1h-1v1h-3v1h-1v6h-1v2h-2v4h-1v1h-2v2h1v1h-1v2h-1v1h-5v1h-4v-1h-2v-1h-5v1h-1v2h-2v1h-8v1h-2v-1h-1v-1h-1v-1h-2v-1h-1v-2h-1v-2h-1v1h-1v1h-1v2h-1v3zM148 66h-1v-1h1zM160 35v-1h1v1zM88 61v3h4v-1h1v-2h-1v-1h-3v1zM82 62v1h1v-1zM81 63v1h1v-1zM123 82v1h1v-1zM124 92h2v1h3v-1h3v-1h1v-1h-8v1h-1zM142 91h2v-1h-2zM146 104h5v-2h1v-2h-4v1h-1v1h1v1h-2zM157 100h3v1h2v2h-3v-1h-1v-1h-4v1h-1v2h-1v1h2v1h1v-1h4v-1h4v-1h1v1h3v-1h2v-1h-1v-2h-6v-1h-5zM160 13h-1v1h1zM158 18v1h1v-1zM173 42v4h1v1h-2v1h-1v3h-1v6h-1v3h-2v6h1v1h1v-1h2v2h1v8h-1v5h1v1h2v-1h4v-2h-1v-3h1v-11h-1v-3h1v-1h2v-1h1v1h1v5h-1v1h1v1h1v1h1v1h2v5h1v1h3v-1h-1v-1h1v-1h5v-2h-1v-1h-1v-1h-1v-1h-1v-3h1v-1h-1v-2h-1v-1h-1v-2h-1v-1h-1v-1h-1v-1h-2v-1h3v-1h2v-1h2v-1h1v-1h1v-1h1v-1h1v-1h2v1h2v-3h-4v1h-5v1h-1v1h-2v-1h-2v1h-1v1h-1v2h-3v-1h-1v-2h-2v-1h-1v-2h-1v-4h1v-2h1v-1h1v-1h2v1h18v1h5v-1h3v-1h1v-1h1v-1h1v-1h1v-2h1v-1h1v-1h-1v-1h-2v2h-2v1h-1v1h-1v1h-1v1h-6v-1h-2v1h-2v-1h-5v-1h-4v-1h-4v1h-1v2h-4v1h-1v2h-1v3zM168 99v1h1v-1zM171 103h1v-2h-1zM174 104h8v1h1v-1h6v-1h5v-1h2v-1h2v-1h-2v-1h-1v1h-1v1h-2v1h-2v-1h-2v1h-4v-1h-2v-1h-6v1h-2zM172 110v1h2v1h1v1h1v1h4v-1h1v-1h-1v-1h-1v-1h-2v-1h-1v-1h-1v-1h-1v1h-1v-1h-1v1h-4v2zM178 83v4h1v-4zM179 91v1h1v-1zM187 45v1h1v-1zM191 80h2v-2h1v-3h-2v3h-1zM189 80v-2h-1v2zM188 115v1h1v-1zM223 14v-4h-1v4zM214 16h-1v2h1zM197 52v1h1v-1h2v-1h-2v-1h-3v3h1v-1zM208 56v-1h4v-1h-4v-1h-1v1h-2v1h1v1zM200 53h-1v1h1zM201 55v1h1v-1zM215 55v1h1v-1zM213 55v1h1v-1zM217 56h-1v2h1zM218 66v1h1v1h2v1h2v-1h2v-1h1v-1h-1v-1h-1v-1h-1v-1h-2v1h-4v2zM196 72h1v-1h1v-1h-2zM193 82h2v-2h2v-2h-1v-3h1v-2h-2v5h-1v2h-1zM220 96h-4v1h5v-1h1v-1h-2zM206 101h4v-1h1v-1h-5zM201 99v1h1v-1zM205 100h-2v2h1v-1h1zM201 100h-2v1h-1v1h2v-1h1zM206 108h-4v1h-1v2h-1v1h1v1h-1v1h4v-1h3v-1h1v-1h1v-1h1v-4h1v-1h-3v1h-2zM199 115h-1v1h-1v1h-2v1h3v-1h1zM236 26v-2h-2v1h-1v3h1v-1h1v-1zM231 28v-1h-1v1zM228 32h-1v3h2v-1h1v-1h1v-4h-1v-1h-1v1h-1zM230 36h-2v3h1v5h1v1h1v-2h-1v-4h5v1h1v-2h-2v-1h-1v-1h1v-1h2v-4h-2v1h-2v2h-1v1h-1zM226 36v1h1v-1zM247 44h3v-1h1v1h2v1h1v-2h-1v-1h-5v1h-1zM227 46v2h1v-2h1v-1h-1v-1h-3v3h1v-1zM250 44v1h1v-1zM248 46h2v-1h-2zM231 47h1v-2h-1zM254 48v2h-1v1h-1v1h4v1h3v3h1v1h1v1h9v-1h2v2h-1v1h-2v-1h-3v1h-1v1h-6v1h1v1h2v1h2v1h1v3h-1v1h1v1h1v1h1v-1h2v-3h1v-1h1v1h1v1h1v1h3v1h2v1h1v1h1v1h6v1h2v1h3v1h4v1h2v1h2v1h1v1h1v2h1v1h1v2h1v2h1v1h1v1h1v1h-2v1h1v1h1v2h-5v1h-1v1h-1v2h-1v3h5v-1h1v1h2v-1h1v-1h1v-1h1v1h5v1h1v1h1v1h2v2h1v1h1v1h1v-16h-1v-3h1v-27h-2v-1h-4v-1h-5v-1h-2v-1h-2v-1h-2v-1h-3v-1h-1v-1h-2v1h-2v1h-2v3h-3v1h-3v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v-1h-2v-2h-1v-3h-3v-2h-1v-5h1v-2h-1v-3h-1v-1h-5v-1h-2v-1h-3v-1h-1v1h-2v1h-2v1h-3v1zM278 69h1v1h-1zM308 94v1h-1v-1zM309 95v1h-1v-1zM305 99h1v1h-1zM306 98h1v1h-1zM307 97h1v1h-1zM272 63v1h-1v-1zM309 93h-1v-1h1zM229 47v1h1v-1zM249 47v1h1v-1zM250 51h2v-3h-2zM227 54h5v-1h-1v-1h-2v-1h-1v1h-1zM244 56h4v-2h-3v1h-1zM231 64h2v1h1v1h2v-1h3v1h3v-1h2v1h2v1h2v1h2v1h1v-3h-1v-1h-1v-1h-1v-1h-4v-1h-12v1h-1zM230 66h1v-2h-1zM231 68h2v-1h-2zM258 92v1h1v-1zM255 97v-1h1v-1h1v-3h-1v1h-1v1h-1v1h-1v3h1v-1zM226 95v1h1v-1zM242 97v1h2v-1zM251 99v1h1v-1zM230 99v1h1v-1zM267 80h-1v2h1zM266 82h-2v1h2zM276 90v-2h2v-8h-2v2h-1v2h-1v5h-1v1zM276 86h1v1h-1zM286 50h3v-1h-1v-1h-1v-1h-3v1h2zM279 49v1h1v-1zM287 53h-4v1h4zM287 54v1h6v-1zM275 56v1h1v-1z"/>
+</defs>
+<rect width="100%" height="100%" fill="url(#ocean)"/>
+<g transform="translate(109.50 20) scale(2.5)">
+<g shape-rendering="crispEdges">
+<path d="M-48 -22h420v182H-48z" fill="url(#grid)"/>
+<path d="M-48 -22h420v182H-48z" fill="url(#ripples)"/>
+<use href="#land" fill="#234777" stroke="#30629c" stroke-width="4" opacity=".46"/>
+<use href="#land" fill="#12274d" stroke="#12274d" stroke-width="1.5" y="2"/>
+<use href="#land" fill="#15708a" y="1.5"/>
+<use href="#land" fill="url(#forest)" stroke="#8effd5" stroke-width=".85"/>
+<use href="#land" fill="url(#trees)"/>
+<use href="#peak" x="34" y="36"/><use href="#peak" x="53" y="54"/>
+<use href="#peak" x="121" y="50"/><use href="#peak" x="141" y="44"/>
+<use href="#peak" x="298" y="68"/><use href="#peak" x="309" y="72"/>
+</g>
+<g transform="translate(112 16) scale(0.92)">
+<g class="boat"><g class="lift">
+  <path fill="#ffb174" d="M-12 0h25v2h-2v2H-9V2h-3z"/>
+  <path fill="#ad5c65" d="M-9 3h20v1H9v1H-7V4h-2z"/>
+  <path fill="#fff0d1" d="M0 -16h1V0H0zM-2 -13v11h-9v-1h2v-2h2v-2h2v-3h1v-3z"/>
+  <path fill="#ffc789" d="M2 -12h1v3h2v3h2v2h2v2H2z"/>
+  <path fill="#ff7876" d="M1 -16h7v3H1z"/>
+  <path fill="#fff" d="M1 -14.5h7v1.5H1z"/>
+</g>
+<path class="wave" fill="#95ede3" d="M-10 6H9v1h-19zM-17 7h4v1h-4zM-6 9h8v1h-8z"/>
+</g>
+</g>
+</g>
+<g transform="translate(948 85) scale(1.16)">
+<g fill="none" stroke="#a7c4f3" opacity=".56">
+  <circle r="20" stroke-width=".6"/>
+  <path d="M-14 -14l28 28m0 -28l-28 28M-24 0h48M0 -24v48" stroke-width=".9"/>
+</g>
+<path fill="#8ba2df" d="M-24 0l20 -4l4 -20l4 20l20 4l-20 4l-4 20l-4 -20z"/>
+<path fill="#d3eaff" d="M-24 0h24v24l-4 -20zM0 0h24L4 -4L0 -24z"/>
+<path fill="#ff9a68" d="M0 -26l5 26h-10z"/><path fill="#ffdaa0" d="M0 -26V0H-5z"/>
+<circle r="3.4" fill="#1a2446"/><circle r="1.7" fill="#fff2d6"/>
+<path fill="none" stroke="#fff6db" stroke-width="1.8" d="M-3 -32v-8l6 8v-8"/>
+</g>
+<use href="#star" class="wave" x="144.50" y="175.00" style="animation-delay:0.0s"/>
+<use href="#star" class="wave" x="259.50" y="35.00" style="animation-delay:-0.87s"/>
+<use href="#star" class="wave" x="312.00" y="87.50" style="animation-delay:-1.74s"/>
+<use href="#star" class="wave" x="557.00" y="40.00" style="animation-delay:-2.61s"/>
+<use href="#star" class="wave" x="762.00" y="75.00" style="animation-delay:-3.48s"/>
+<use href="#star" class="wave" x="702.00" y="235.00" style="animation-delay:-4.35s"/>
+<use href="#star" class="wave" x="829.50" y="295.00" style="animation-delay:-5.22s"/>
+<path d="M418 265L395 288H277" stroke="#ffbc78" stroke-width="1.8" fill="none"/>
+<rect width="5" height="5" x="274.5" y="285.5" fill="#ffcd8a"/>
+<g transform="translate(418 265) scale(1.45)">
+<circle r="30" fill="url(#sun)"/>
+<g class="echo" fill="none" stroke="#ffba69" opacity=".38"><circle r="20" stroke-width="1.5"/></g>
+<g class="echo" style="animation-delay:-1.6s" fill="none" stroke="#ffe198" opacity=".56"><circle r="12"/></g>
+<circle r="5" fill="#421f49"/><circle r="3.4" fill="#fff3b5"/>
+<g class="lift">
+  <path fill="#481b42" d="M-6 -31H6v2h4v3h2v11h-3v3H6v3H3v4h-6v-4h-3v-3h-3v-3h-3v-11h2v-3h4z"/>
+  <path fill="#ff915e" d="M-5 -29H5v2h3v3h2v8H7v3H4v3H1v3h-2v-3h-3v-3h-3v-3h-3v-8h2v-3h3z"/>
+  <path fill="#ffd47b" d="M-5 -29H5v2h3v3h2v4H7v3H4v2h-11v-1h-3v-8h2v-3h3z"/>
+  <path fill="#fff2c4" d="M-5 -27h4v2h-4v2h-3v-2h3z"/>
+  <circle cy="-21" r="4.5" fill="#492440"/>
+</g>
+</g>
+<g transform="translate(48 229) scale(4.8)">
+<g fill="#fff0c7" fill-rule="evenodd" stroke="#fff0c7" stroke-width=".24">
+  <path d="M0 7V0h1v1h1v1h1V1h1V0h1v7H4V2H3v2H2V2H1v5z"/>
+  <path id="a" d="M7 7V1h1V0h3v1h1v6h-1V4H8v3zM8 1v2h3V1z"/>
+  <path d="M14 0h1v6h4v1h-5z"/>
+  <use href="#a" x="14"/>
+  <path d="M28 7V0h1v1h1v2h1v1h1V0h1v7h-1V6h-1V4h-1V3h-1v4z"/>
+  <path d="M36 0h4v1h-4v5h3V4h-1V3h2v3h-1v1h-3V6h-1V1h1z"/>
+</g>
+</g>
+<text x="48" y="295" fill="#d8e4ff" font-size="22" font-weight="600" font-family="Segoe UI,Arial,sans-serif">East Java, Indonesia</text>
+</svg>

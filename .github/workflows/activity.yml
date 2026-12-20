@@ -1,0 +1,53 @@
+name: Refresh GitHub activity
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'art/*.py'
+      - '.github/workflows/activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Verify coverage of the calendar
+        run: python3 art/test_activity.py
+      - name: Select the output branch
+        shell: bash
+        run: |
+          out="$RUNNER_TEMP/profile-art"
+          if git ls-remote --exit-code --heads origin refs/heads/activity; then
+            git fetch --depth=1 origin refs/heads/activity
+            git worktree add --detach "$out" FETCH_HEAD
+          else
+            git worktree add --orphan -b activity "$out"
+          fi
+      - name: Read public activity and draw all variants
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 art/build.py activity "$RUNNER_TEMP/profile-art"
+      - name: Publish only the validated graphics and their text equivalent
+        shell: bash
+        run: |
+          out="$RUNNER_TEMP/profile-art"
+          git -C "$out" add -- 'arcade*.svg' 'metrics*.svg' README.md
+          if git -C "$out" diff --cached --quiet; then
+            echo "Already current"
+            exit 0
+          fi
+          git -C "$out" -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Refresh public activity for $(date -u +%F)"
+          git push origin "$(git -C "$out" rev-parse HEAD):refs/heads/activity"
