@@ -64,6 +64,6 @@ if __name__ == '__main__':
     tasks.add_parser('activity').add_argument('output', type=Path)
     args = parser.parse_args()
     if args.task == 'map':
-        write_variants(Path(__file__).resolve().parents[1]/'assets','nusantara',nusantara.draw)
+        write_variants(Path(__file__).resolve().parents[1]/'assets','islands',nusantara.draw)
     else:
         activity(args.output, data.collect())

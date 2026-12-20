@@ -111,7 +111,7 @@ def station(d):
     d.rectangle((0,8,70,25),"#5a4088")
     d.rectangle((0,9,69,24),"#17203c")
     d.line((0,10,63,10),"#347387")
-    lettering(d,19,14,"MALANG",AQUA)
+    lettering(d,19,14,"STASIUN",AQUA)
     d.line((4,17,14,17),AQUA)
     d.line((7,14,4,17,7,20),AQUA)
     for x in range(3,68,6):d.line((x,28,x-5,33),VIOLET,2)
@@ -307,5 +307,5 @@ def frames(compact=False):
 
 
 if __name__=="__main__":
-    export(frames(),"malang",delay=90,still=36)
-    export(frames(True),"malang-compact",delay=90,still=36)
+    export(frames(),"rain",delay=90,still=36)
+    export(frames(True),"rain-compact",delay=90,still=36)

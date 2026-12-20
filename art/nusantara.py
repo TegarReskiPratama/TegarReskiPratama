@@ -1,13 +1,11 @@
-"""Indonesia at seven pixel cells per degree, with the city of Malang marked.
+"""Indonesia at seven pixel cells per degree.
 
 The silhouette is a rasterized outline of Natural Earth's public-domain 1:50m
-country polygons (https://www.naturalearthdata.com). The lettering, ship,
-land textures, compass and marker are original pixel art.
+country polygons (https://www.naturalearthdata.com). The ship, land textures
+and compass are original pixel art.
 """
 
 # Equirectangular grid in the SVG runs east and south from 95 E, 6 N.
-# The city centroid comes from https://ungegn.un.org/dashboard/cities/details?id=2837
-MALANG = (112.634, -7.977)
 COAST = (
     "M15 5h-8v-1h-1v-1h-4v4h1v2h1v1h1v1h1v1h1v1h2v2h1v1h3v1h1v1h1v1h1v2h1v1h1v1h1v3h2v1h2v1h2v1h1"
     "v2h1v4h1v3h1v2h1v1h2v1h1v1h1v2h1v1h1v1h1v2h1v2h1v2h1v2h1v3h1v2h1v1h1v1h1v1h1v2h2v1h1v1h1v1h1"
@@ -152,12 +150,10 @@ COAST = (
 
 MOTION = """
 @keyframes tide {0%,100%{opacity:.18}50%{opacity:.68}}
-@keyframes ping {0%{transform:scale(.2);opacity:1}83%,100%{transform:scale(1.4);opacity:0}}
 @keyframes sail {0%,100%{transform:translateX(-13px)}50%{transform:translateX(13px)}}
 @keyframes bob {0%,100%{transform:translateY(-1px)}50%{transform:translateY(1px)}}
 @media(prefers-reduced-motion:no-preference){
   .wave{animation:tide 3.8s infinite ease-in-out}
-  .echo{animation:ping 3.2s infinite ease-out}
   .boat{animation:sail 24s infinite ease-in-out}
   .lift{animation:bob 2.3s infinite ease-in-out}
 }
@@ -168,9 +164,6 @@ WATER = """
   <stop stop-color="#2e1e52"/><stop offset=".5" stop-color="#12203f"/>
   <stop offset="1" stop-color="#1a2e51"/>
 </linearGradient>
-<radialGradient id="sun">
-  <stop stop-color="#ffb359" stop-opacity=".45"/><stop offset="1" stop-color="#ff7559" stop-opacity="0"/>
-</radialGradient>
 <linearGradient id="forest" x2=".3" y2="1">
   <stop stop-color="#73e4b6"/><stop offset=".5" stop-color="#32b3a4"/>
   <stop offset="1" stop-color="#2887a1"/>
@@ -181,13 +174,11 @@ WATER = """
 </pattern>
 <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
   <path d="M0 28V0H28" fill="none" stroke="#83b4e3" stroke-width=".5" opacity=".31"/>
-  <path d="M0 0H1V1H0zM27 0h1v1h-1zM0 27h1v1H0zM27 27h1v1h-1z" fill="#93beea" opacity=".26"/>
 </pattern>
 <pattern id="ripples" width="93" height="54" patternUnits="userSpaceOnUse">
   <path class="wave" fill="#75c5d2" opacity=".4" d="M8 13h3v-1h3v1h3v1H8zM52 18h2v1h-2zM37 37h4v-1h3v1h3v1H37zM72 45h2v1h-2z"/>
   <path class="wave" style="animation-delay:-2s" fill="#9b99f7" opacity=".4" d="M26 9h3v1h-3zM65 26h2v-1h4v1h2v1h-8zM12 45h4v1h-4zM85 7h3v1h-3z"/>
 </pattern>
-<path id="star" d="M0 -5v10M-4 0h8" stroke="#ffe6af" stroke-width="1.3"/>
 <g id="peak">
   <path fill="#165974" d="M-6 1h1v-2h2v-2h1v-2h2v2h2v2h1v-1h2v2h1v1h1v1H-6z"/>
   <path fill="#52cab3" d="M-5 0h1v-1h1v-2h2v3zM1 1h2v-2h1v2z"/>
@@ -220,49 +211,15 @@ COMPASS = """
 <path fill="none" stroke="#fff6db" stroke-width="1.8" d="M-3 -32v-8l6 8v-8"/>
 """
 
-MARKER = """
-<circle r="30" fill="url(#sun)"/>
-<g class="echo" fill="none" stroke="#ffba69" opacity=".38"><circle r="20" stroke-width="1.5"/></g>
-<g class="echo" style="animation-delay:-1.6s" fill="none" stroke="#ffe198" opacity=".56"><circle r="12"/></g>
-<circle r="5" fill="#421f49"/><circle r="3.4" fill="#fff3b5"/>
-<g class="lift">
-  <path fill="#481b42" d="M-6 -31H6v2h4v3h2v11h-3v3H6v3H3v4h-6v-4h-3v-3h-3v-3h-3v-11h2v-3h4z"/>
-  <path fill="#ff915e" d="M-5 -29H5v2h3v3h2v8H7v3H4v3H1v3h-2v-3h-3v-3h-3v-3h-3v-8h2v-3h3z"/>
-  <path fill="#ffd47b" d="M-5 -29H5v2h3v3h2v4H7v3H4v2h-11v-1h-3v-8h2v-3h3z"/>
-  <path fill="#fff2c4" d="M-5 -27h4v2h-4v2h-3v-2h3z"/>
-  <circle cy="-21" r="4.5" fill="#492440"/>
-</g>
-"""
-
-# Block lettering to match the signs in the sunset and café scenes.
-MALANG_SIGN = """
-<g fill="#fff0c7" fill-rule="evenodd" stroke="#fff0c7" stroke-width=".24">
-  <path d="M0 7V0h1v1h1v1h1V1h1V0h1v7H4V2H3v2H2V2H1v5z"/>
-  <path id="a" d="M7 7V1h1V0h3v1h1v6h-1V4H8v3zM8 1v2h3V1z"/>
-  <path d="M14 0h1v6h4v1h-5z"/>
-  <use href="#a" x="14"/>
-  <path d="M28 7V0h1v1h1v2h1v1h1V0h1v7h-1V6h-1V4h-1V3h-1v4z"/>
-  <path d="M36 0h4v1h-4v5h3V4h-1V3h2v3h-1v1h-3V6h-1V1h1z"/>
-</g>
-"""
-
-
 def draw(width, animated=True):
     """Return a standalone SVG with no font, script or network dependencies."""
     small = width < 600
     height, scale, top = (211, 1.22, 16) if small else (340, 2.5, 20)
     left = (width - 46*7*scale)/2
-    mx = round(left+(MALANG[0]-95)*7*scale)
-    my = round(top+(6-MALANG[1])*7*scale)
-    tx, ty, textsize, end = (20, 149, 15, 136) if small else (48, 229, 22, 277)
     star_scale = .73 if small else 1.16
-    icon_scale = .85 if small else 1.45
-    # The leader bends below the coast of Java to keep the island visible.
-    knee = ty+(11 if small else 59)
-    bend = mx - (knee-my)
     shapes = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">',
-        '<title>Malang, East Java, Indonesia</title>',
+        '<title>Indonesian archipelago</title>',
         f'<style>{MOTION}</style>' if animated else '',
         '<defs>', WATER, f'<path id="land" d="{COAST}"/>', '</defs>',
         '<rect width="100%" height="100%" fill="url(#ocean)"/>',
@@ -283,15 +240,5 @@ def draw(width, animated=True):
         '</g>',
         f'<g transform="translate({width-(43 if small else 76)} {50 if small else 85}) scale({star_scale})">{COMPASS}</g>',
     ]
-    for index, (x, y) in enumerate([(14, 62), (60, 6), (81, 27), (179, 8), (261, 22), (237, 86), (288, 110)]):
-        delay = round(-index*.87, 2)
-        shapes.append(f'<use href="#star" class="wave" x="{left+x*scale:.2f}" y="{top+y*scale:.2f}" style="animation-delay:{delay}s"/>')
-    shapes.extend([
-        f'<path d="M{mx} {my}L{bend} {knee}H{end}" stroke="#ffbc78" stroke-width="1.8" fill="none"/>',
-        f'<rect width="5" height="5" x="{end-2.5}" y="{knee-2.5}" fill="#ffcd8a"/>',
-        f'<g transform="translate({mx} {my}) scale({icon_scale})">{MARKER}</g>',
-        f'<g transform="translate({tx} {ty}) scale({2.55 if small else 4.8})">{MALANG_SIGN}</g>',
-        f'<text x="{tx}" y="{ty+(43 if small else 66)}" fill="#d8e4ff" font-size="{textsize}" font-weight="600" font-family="Segoe UI,Arial,sans-serif">East Java, Indonesia</text>',
-        '</svg>',
-    ])
+    shapes.append('</svg>')
     return '\n'.join(shapes) + '\n'

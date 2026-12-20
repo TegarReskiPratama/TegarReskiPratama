@@ -3,7 +3,7 @@
   <img src="./assets/dusk.gif" width="100%" alt="cryptyx — Code. Learn. Build. Repeat. A train passes below a rooftop at sunset.">
 </picture>
 
-I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Malang and build machine learning tools.
+I'm **Tegar Reski Pratama**. I study Informatics and build machine learning tools.
 
 <h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal.png"><img src="./assets/terminal.gif" width="24" height="24" align="absmiddle" alt=""></picture> &nbsp;Languages &amp; tools</h3>
 
@@ -82,15 +82,15 @@ I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Mal
 </p>
 
 <picture>
-  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/nusantara-compact-still.svg">
-  <source media="(max-width: 690px)" srcset="./assets/nusantara-compact.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nusantara-still.svg">
-  <img src="./assets/nusantara.svg" width="100%" alt="Malang, East Java, on a pixel map of Indonesia.">
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/islands-compact-still.svg">
+  <source media="(max-width: 690px)" srcset="./assets/islands-compact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/islands-still.svg">
+  <img src="./assets/islands.svg" width="100%" alt="A sailboat on a pixel map of the Indonesian archipelago.">
 </picture>
 
 <picture>
-  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/malang-compact.png">
-  <source media="(max-width: 690px)" srcset="./assets/malang-compact.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/malang.png">
-  <img src="./assets/malang.gif" width="100%" alt="A cat chases a firefly past a coffee shop on a rainy night in Malang.">
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/rain-compact.png">
+  <source media="(max-width: 690px)" srcset="./assets/rain-compact.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rain.png">
+  <img src="./assets/rain.gif" width="100%" alt="A cat chases a firefly past a coffee shop on a rainy night.">
 </picture>
