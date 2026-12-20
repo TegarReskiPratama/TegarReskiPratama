@@ -17,15 +17,16 @@ class CalendarTests(unittest.TestCase):
                             for i in range(length)]
                     grid = weeks(days)
                     for wrap in (len(grid),ceil(len(grid)/2)):
-                        path, hits, steps, distances = course(grid,wrap)
-                        for values in (steps,distances):
-                            self.assertEqual(len(path),len(values))
-                            self.assertTrue(all(a < b for a,b in zip(values, values[1:])))
+                        path, hits, steps = course(grid,wrap)
+                        self.assertEqual(sum(a[2] != b[2] for a,b in zip(path,path[1:])),
+                                         int(wrap < len(grid)))
+                        self.assertEqual(steps, sum(abs(x-xx)+abs(y-yy)
+                                                   for (x,y,i),(xx,yy,j) in zip(path,path[1:]) if i==j))
                         for col,week in enumerate(grid):
                             panel, slot = divmod(col,wrap)
                             for row,(_,n,_) in week.items():
                                 if n:
-                                    self.assertTrue(0 < hits[(slot,row,panel)] < steps[-1])
+                                    self.assertTrue(0 < hits[(slot,row,panel)] < steps)
 
     def test_incomplete_data(self):
         with self.assertRaises(ValueError):

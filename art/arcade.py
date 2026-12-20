@@ -27,7 +27,7 @@ def course(grid, wrap):
     for col, week in enumerate(grid):
         panel, x = divmod(col, wrap)
         if col == wrap:
-            points.extend([(wrap + 1, row, 0), (-2, row, 1)])
+            points.extend([(wrap, row, 0), (-1, row, 1)])
         points.append((x, row, panel))
         targets = sorted(r for r in week if week[r][1])
         if targets:
@@ -41,22 +41,17 @@ def course(grid, wrap):
                 points.append((x, goal, panel))
                 row = goal
     points.append(((len(grid)-1) % wrap + 3, row, (len(grid)-1)//wrap))
-    # Both track lengths match except for the covered hop to the second line on phones.
+    # The second strip is a new SVG subpath, so the off-screen hop takes no time.
     step = 0
-    logical, physical = [0], [0]
     for (x, y, i), (xx, yy, j) in zip(points, points[1:]):
+        if i != j:
+            continue
         travel = abs(xx-x) + abs(yy-y)
-        if i == j:
-            for n in range(travel):
-                step += 1
-                pos = (x + (xx-x)*(n+1)//travel, y + (yy-y)*(n+1)//travel, i)
-                hits.setdefault(pos, step)
-        else:
+        for n in range(travel):
             step += 1
-            travel = ((xx-x)**2 + (yy-y+10)**2)**.5
-        logical.append(step)
-        physical.append(physical[-1] + travel)
-    return points, hits, logical, physical
+            pos = (x + (xx-x)*(n+1)//travel, y + (yy-y)*(n+1)//travel, i)
+            hits.setdefault(pos, step)
+    return points, hits, step
 
 
 def draw(days, width, animated=True):
@@ -72,8 +67,7 @@ def draw(days, width, animated=True):
     def xy(x, y, panel):
         return left + pitch*x, top + pitch*(y + panel*10)
 
-    path, hits, logical, physical = course(grid, wrap)
-    length = logical[-1]
+    path, hits, length = course(grid, wrap)
     speed = max(8, length / 27)
     duration = length / speed
     start = min((v for (x, y, panel), v in hits.items() if panel == 0 and
@@ -81,7 +75,8 @@ def draw(days, width, animated=True):
     phase = max(11, start-3)
     timer = f'dur="{duration:.5f}s" repeatCount="indefinite"'
     begin = f'begin="-{phase/speed:.5f}s"'
-    points = ' '.join('%s,%s' % xy(*p) for p in path)
+    points = ' '.join(('M' if i == 0 or path[i-1][2] != p[2] else 'L') + '%s,%s' % xy(*p)
+                      for i,p in enumerate(path))
     boxes = ''.join(f'<rect x="{left-pitch}" y="{top-pitch+10*pitch*i}" width="{(wrap+1)*pitch}" height="{8*pitch}"/>'
                     for i in range(2 if small else 1))
     size = pitch-3
@@ -93,7 +88,7 @@ def draw(days, width, animated=True):
         '<defs>',
         '<linearGradient id="floor" x2="0" y2="1"><stop stop-color="#251839"/><stop offset="1" stop-color="#131932"/></linearGradient>',
         f'<rect id="cell" x="{-size/2}" y="{-size/2}" width="{size}" height="{size}" rx="2.8"/>',
-        f'<path id="course" d="M{points}"/>',
+        f'<path id="course" d="{points}"/>',
         f'<clipPath id="board">{boxes}</clipPath>',
         '<path id="crunch" d="M-14 0h-5M14 0h5M0 -14v-5M0 14v5M10 10l3 3M-10 10l-3 3M10 -10l3 -3M-10 -10l-3 -3" stroke="#ffe397" stroke-width="2.6"/>',
         '</defs>',
@@ -128,15 +123,11 @@ def draw(days, width, animated=True):
     svg.append('<g clip-path="url(#board)">')
     segments = ['#ffca6d','#ffb368','#ff936b','#fc7f85','#f1749f','#d66dc1','#bc76de','#a488f2','#9284df']
     # The head and tail share the same path. On mobile the jump between panels is hidden.
-    def fractions(seq):
-        return ';'.join(f'{v / seq[-1]:.7f}' for v in seq)
-    timing = (f'calcMode="linear" keyTimes="{fractions(logical)}" keyPoints="{fractions(physical)}"'
-              if small else 'calcMode="paced"')
     free = max(range(wrap-9), key=lambda c: sum(not grid[i].get(3, ('',0))[1] for i in range(c,c+9)))
     for idx in reversed(range(len(segments))):
         if animated:
             svg.append(f'<g><animateMotion {timer} begin="-{(phase-idx*.85)/speed:.5f}s" '
-                       f'rotate="auto" {timing}><mpath href="#course"/></animateMotion>')
+                       'rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>')
         else:
             x,y = xy(free+8-idx,3,0)
             svg.append(f'<g transform="translate({x},{y})">')
