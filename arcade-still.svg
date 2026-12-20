@@ -1,0 +1,515 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330" role="img">
+<title>112 contributions from 2025-12-21 to 2026-12-20</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#ccc9eb;font-weight:500;font-size:16px}</style>
+<defs>
+<linearGradient id="floor" x2="0" y2="1"><stop stop-color="#251839"/><stop offset="1" stop-color="#131932"/></linearGradient>
+<rect id="cell" x="-7.5" y="-7.5" width="15" height="15" rx="2.8"/>
+<path id="course" d="M8,219 44,219 62,219 62,183 80,183 98,183 116,183 134,183 134,237 152,237 170,237 188,237 206,237 206,201 224,201 242,201 260,201 278,201 278,255 296,255 314,255 332,255 350,255 350,219 368,219 386,219 404,219 422,219 422,183 440,183 458,183 476,183 494,183 494,273 512,273 512,165 530,165 530,219 530,237 548,237 566,237 566,201 584,201 602,201 620,201 638,201 638,183 656,183 674,183 692,183 710,183 710,237 728,237 746,237 764,237 764,219 782,219 782,201 800,201 818,201 836,201 854,201 854,255 872,255 872,237 872,219 890,219 908,219 926,219 944,219 962,219 962,237 962,255 962,273 980,273 980,165 1034,165"/>
+<clipPath id="board"><rect x="26" y="147" width="972" height="144"/></clipPath>
+<path id="crunch" d="M-14 0h-5M14 0h5M0 -14v-5M0 14v5M10 10l3 3M-10 10l-3 3M10 -10l3 -3M-10 -10l-3 -3" stroke="#ffe397" stroke-width="2.6"/>
+</defs>
+<rect width="100%" height="100%" fill="url(#floor)"/>
+<g shape-rendering="crispEdges"><defs><clipPath id="runner-clip"><rect width="1024" height="112"/></clipPath></defs><g clip-path="url(#runner-clip)"><defs><linearGradient id="runner-dusk" x2="0" y2="1"><stop stop-color="#191843"/><stop offset=".35" stop-color="#623992"/><stop offset=".62" stop-color="#d169a1"/><stop offset="1" stop-color="#ffb87e"/></linearGradient><linearGradient id="runner-sun" x2="0" y2="1"><stop stop-color="#fff6b8"/><stop offset="1" stop-color="#ffa069"/></linearGradient><path id="runner-spark" d="M-1-5h2v4h3v2h-3v4h-2v-4h-3v-2h3Z"/><g id="runner-cloud"><path fill="#ffb48c" d="M0 13h11v-3h6V8h12V5h6V2h9V0h14v3h5v3h5v3h11v2h6v2h19v2H0Z"/><path fill="#df739c" d="M5 14h13v-2h14V8h5V5h8V2h11v3h6v3h4v3h11v2h6v2H5Z"/><path fill="#b15da1" d="M21 15h15v-3h6v-2h5V7h9v3h6v2h8v3Z"/></g></defs><path fill="url(#runner-dusk)" d="M0 0H1024V74H0Z"/><path fill="#8466b2" d="M473 27h2v2h-2ZM157 14h2v2h-2ZM295 21h2v2h-2ZM692 27h2v2h-2ZM57 7h2v2h-2ZM705 15h2v2h-2ZM587 32h2v2h-2ZM322 22h2v2h-2ZM832 18h2v2h-2ZM632 26h2v2h-2ZM421 34h2v2h-2ZM819 5h2v2h-2ZM985 5h2v2h-2ZM339 17h2v2h-2ZM986 6h2v2h-2ZM343 28h2v2h-2ZM554 7h2v2h-2ZM828 35h2v2h-2ZM354 20h2v2h-2ZM368 35h2v2h-2ZM958 22h2v2h-2ZM779 6h2v2h-2ZM525 36h2v2h-2ZM599 21h2v2h-2ZM103 35h2v2h-2ZM293 15h2v2h-2ZM815 29h2v2h-2ZM746 3h2v2h-2ZM309 41h2v2h-2Z"/><path fill="#bf9ada" d="M384 13h2v2h-2ZM835 12h2v2h-2ZM586 6h2v2h-2ZM199 15h2v2h-2ZM755 17h2v2h-2ZM932 8h2v2h-2ZM704 38h2v2h-2ZM7 19h2v2h-2ZM934 31h2v2h-2ZM740 23h2v2h-2ZM834 40h2v2h-2ZM739 14h2v2h-2ZM129 23h2v2h-2ZM717 19h2v2h-2ZM983 17h2v2h-2ZM1020 17h2v2h-2ZM291 32h2v2h-2ZM655 15h2v2h-2ZM30 4h2v2h-2ZM237 38h2v2h-2ZM450 26h2v2h-2ZM999 21h2v2h-2ZM993 10h2v2h-2ZM698 12h2v2h-2ZM619 13h2v2h-2ZM373 38h2v2h-2ZM453 7h2v2h-2ZM898 18h2v2h-2ZM326 19h2v2h-2Z"/><path fill="#ffdac4" d="M93 6h2v2h-2ZM272 21h2v2h-2ZM960 22h2v2h-2ZM734 12h2v2h-2ZM383 11h2v2h-2ZM43 7h2v2h-2ZM481 5h2v2h-2ZM278 14h2v2h-2ZM918 36h2v2h-2ZM879 11h2v2h-2ZM842 5h2v2h-2ZM276 34h2v2h-2ZM952 15h2v2h-2ZM1014 30h2v2h-2ZM89 10h2v2h-2ZM639 5h2v2h-2ZM591 25h2v2h-2ZM996 6h2v2h-2ZM143 34h2v2h-2ZM221 9h2v2h-2ZM98 21h2v2h-2ZM352 5h2v2h-2ZM877 22h2v2h-2ZM638 38h2v2h-2ZM355 27h2v2h-2ZM698 42h2v2h-2ZM666 32h2v2h-2ZM330 20h2v2h-2ZM643 25h2v2h-2Z"/><use href="#runner-spark" x="50" y="16" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="140" y="10" fill="#ffe8bc" class="runner-star runner-late"/><use href="#runner-spark" x="181" y="17" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="270" y="28" fill="#ffe8bc" class="runner-star runner-late"/><use href="#runner-spark" x="370" y="25" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="452" y="20" fill="#ffe8bc" class="runner-star runner-late"/><use href="#runner-spark" x="561" y="8" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="602" y="18" fill="#ffe8bc" class="runner-star runner-late"/><use href="#runner-spark" x="714" y="23" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="789" y="11" fill="#ffe8bc" class="runner-star runner-late"/><use href="#runner-spark" x="868" y="27" fill="#ffe8bc" class="runner-star"/><use href="#runner-spark" x="947" y="14" fill="#ffe8bc" class="runner-star runner-late"/><g transform="translate(676 19)"><path fill="#ffac8a" opacity=".18" d="M-12-4H12V0H19V5H24V13H28V34H-28V13H-24V5H-19V0H-12Z"/><path fill="url(#runner-sun)" d="M-8 0H8V2H13V5H16V8H19V12H21V17H23V24H-23V17H-21V12H-19V8H-16V5H-13V2H-8ZM-23 26H23V30H-23ZM-21 32H21V35H-21ZM-18 38H18V40H-18ZM-14 43H14V45H-14Z"/></g><use href="#runner-cloud" x="-31" y="30"/><use href="#runner-cloud" x="691" y="30"/><use href="#runner-cloud" x="583" y="40"/><use href="#runner-cloud" x="190" y="28"/><use href="#runner-cloud" x="350" y="42"/><use href="#runner-cloud" x="958" y="23"/><path fill="#a95289" d="M0 76V50H18V53H29V57H39V53H55V56H68V52H79V54H94V57H109V61H125V61H133V60H144V57H162V54H178V52H185V47H194V49H202V54H209V58H219V57H235V59H250V61H263V56H271V55H278V51H296V46H314V46H331V45H344V48H352V44H362V48H369V51H378V46H390V51H402V46H417V44H429V44H437V46H445V44H453V44H461V44H473V46H486V44H494V44H511V48H525V45H540V48H555V44H569V44H586V44H594V44H605V47H621V50H630V56H648V62H666V63H684V58H699V52H716V49H726V44H743V48H760V44H770V44H785V49H797V54H805V51H814V49H828V50H838V52H848V47H859V45H866V48H881V48H897V51H910V56H921V60H938V57H955V56H966V58H980V60H995V59H1009V55H1023V59H1031V77H0Z"/><g transform="translate(502 29)">
+<path fill="#563680" d="M-144 47V43H-119V39H-103V37H-91V35H-80V31H-66V28H-56V24H-45V20H-38V17H-33V14H-28V11H-22V8H-18V4H-14V1H-7V3H2V0H10V4H15V7H21V11H25V14H32V18H37V21H47V24H55V27H65V31H75V35H93V38H115V42H136V47Z"/>
+<path fill="#944e90" d="M-14 1H-7V3H2V0H10V4H15V7H21V11H25V14H32V18H37V21H47V24H55V27H65V31H75V35H93V38H115V42H76V39H60V35H51V32H41V29H34V26H27V22H21V19H16V15H11V12H7V9H4V12H1V16H-2V22H-6V28H-11V30H-15V27H-12V21H-9V15H-6V10H-4V7H-14Z"/>
+<path fill="#ef8594" d="M-10 3H3V0H10V4H15V7H21V11H25V14H32V17H23V14H17V11H12V8H7V5H-10Z"/>
+<path fill="#764091" d="M-18 10h5v4h-4v4h-5v4h-6v4h-6v-3h4v-4h7v-4h5ZM10 18h4v5h4v4h5v4h-7v-4h-4v-4h-2Z"/>
+</g><path fill="#71418a" d="M0 76V71H15V68H29V69H44V65H61V63H74V59H89V60H104V58H114V55H125V59H140V56H149V58H164V55H171V59H187V54H203V54H215V54H224V54H231V54H244V54H259V57H271V60H282V59H292V61H304V62H311V59H320V63H330V62H338V57H351V58H368V58H381V59H393V56H401V59H415V61H430V62H447V60H464V59H474V54H481V55H497V54H514V54H526V58H537V57H553V57H566V55H578V54H595V58H605V57H615V54H627V55H645V60H661V64H673V62H685V60H692V58H699V55H706V57H724V59H738V63H755V64H762V64H776V63H783V65H800V67H810V65H818V67H830V64H841V68H859V65H876V69H894V64H910V63H921V67H931V63H945V68H960V70H978V71H989V71H1003V70H1010V70H1027V77H0Z"/><path fill="#422a68" d="M0 73H1024V95H0Z"/><path fill="#2a2057" d="M-4 95V65h4v-3h6v3h3V95ZM10 95V75h4v-3h6v3h8V95ZM31 95V78h4v-3h6v3h7V95ZM52 95V80h4v-3h6v3h4V95ZM69 95V68h4v-3h6v3h1V95ZM74 68v-11h2v11ZM83 95V78h4v-3h6v3h8V95ZM103 95V72h4v-3h6v3h11V95ZM127 95V66h4v-3h6v3h4V95ZM144 95V59h4v-3h6v3h3V95ZM161 95V72h4v-3h6v3h4V95ZM179 95V79h4v-3h6v3h5V95ZM184 79v-11h2v11ZM197 95V61h4v-3h6v3h13V95ZM223 95V59h4v-3h6v3h9V95ZM244 95V76h4v-3h6v3h2V95ZM260 95V73h4v-3h6v3h9V95ZM283 95V75h4v-3h6v3h11V95ZM288 75v-11h2v11ZM307 95V79h4v-3h6v3h3V95ZM323 95V76h4v-3h6v3h7V95ZM343 95V74h4v-3h6v3h13V95ZM348 74v-11h2v11ZM369 95V68h4v-3h6v3h8V95ZM389 95V70h4v-3h6v3h11V95ZM394 70v-11h2v11ZM414 95V62h4v-3h6v3h2V95ZM419 62v-11h2v11ZM429 95V74h4v-3h6v3h13V95ZM453 95V68h4v-3h6v3h1V95ZM458 68v-11h2v11ZM468 95V77h4v-3h6v3h5V95ZM484 95V78h4v-3h6v3h5V95ZM501 95V64h4v-3h6v3h9V95ZM506 64v-11h2v11ZM523 95V70h4v-3h6v3h3V95ZM538 95V69h4v-3h6v3h4V95ZM555 95V63h4v-3h6v3h12V95ZM579 95V70h4v-3h6v3h2V95ZM592 95V78h4v-3h6v3h13V95ZM597 78v-11h2v11ZM616 95V71h4v-3h6v3h1V95ZM631 95V67h4v-3h6v3h5V95ZM636 67v-11h2v11ZM649 95V76h4v-3h6v3h10V95ZM672 95V80h4v-3h6v3h12V95ZM677 80v-11h2v11ZM695 95V59h4v-3h6v3h4V95ZM713 95V66h4v-3h6v3h1V95ZM726 95V64h4v-3h6v3h1V95ZM731 64v-11h2v11ZM739 95V64h4v-3h6v3h11V95ZM763 95V59h4v-3h6v3h7V95ZM768 59v-11h2v11ZM783 95V63h4v-3h6v3h5V95ZM799 95V72h4v-3h6v3h2V95ZM812 95V60h4v-3h6v3h11V95ZM836 95V59h4v-3h6v3h3V95ZM851 95V71h4v-3h6v3h7V95ZM872 95V75h4v-3h6v3h5V95ZM891 95V74h4v-3h6v3h10V95ZM896 74v-11h2v11ZM913 95V71h4v-3h6v3h4V95ZM930 95V62h4v-3h6v3h4V95ZM935 62v-11h2v11ZM947 95V62h4v-3h6v3h10V95ZM952 62v-11h2v11ZM969 95V66h4v-3h6v3h1V95ZM974 66v-11h2v11ZM982 95V62h4v-3h6v3h13V95ZM1006 95V71h4v-3h6v3h3V95ZM1020 95V71h4v-3h6v3h11V95Z"/><path fill="#4c306c" d="M5 65h4V94h-4ZM24 75h4V94h-4ZM44 78h4V94h-4ZM62 80h4V94h-4ZM76 68h4V94h-4ZM97 78h4V94h-4ZM120 72h4V94h-4ZM137 66h4V94h-4ZM153 59h4V94h-4ZM171 72h4V94h-4ZM190 79h4V94h-4ZM216 61h4V94h-4ZM238 59h4V94h-4ZM252 76h4V94h-4ZM275 73h4V94h-4ZM300 75h4V94h-4ZM316 79h4V94h-4ZM336 76h4V94h-4ZM362 74h4V94h-4ZM383 68h4V94h-4ZM406 70h4V94h-4ZM422 62h4V94h-4ZM448 74h4V94h-4ZM460 68h4V94h-4ZM479 77h4V94h-4ZM495 78h4V94h-4ZM516 64h4V94h-4ZM532 70h4V94h-4ZM548 69h4V94h-4ZM573 63h4V94h-4ZM587 70h4V94h-4ZM611 78h4V94h-4ZM623 71h4V94h-4ZM642 67h4V94h-4ZM665 76h4V94h-4ZM690 80h4V94h-4ZM705 59h4V94h-4ZM720 66h4V94h-4ZM733 64h4V94h-4ZM756 64h4V94h-4ZM776 59h4V94h-4ZM794 63h4V94h-4ZM807 72h4V94h-4ZM829 60h4V94h-4ZM845 59h4V94h-4ZM864 71h4V94h-4ZM883 75h4V94h-4ZM907 74h4V94h-4ZM923 71h4V94h-4ZM940 62h4V94h-4ZM963 62h4V94h-4ZM976 66h4V94h-4ZM1001 62h4V94h-4ZM1015 71h4V94h-4ZM1037 71h4V94h-4Z"/><path fill="#ffb787" d="M17 78h3v2h-3ZM74 56h2v2h-2ZM105 81h3v2h-3ZM110 75h3v2h-3ZM115 81h3v2h-3ZM146 68h3v2h-3ZM146 74h3v2h-3ZM151 86h3v2h-3ZM168 75h3v2h-3ZM184 67h2v2h-2ZM186 88h3v2h-3ZM199 88h3v2h-3ZM214 64h3v2h-3ZM225 86h3v2h-3ZM230 62h3v2h-3ZM230 80h3v2h-3ZM235 74h3v2h-3ZM235 80h3v2h-3ZM262 82h3v2h-3ZM288 63h2v2h-2ZM290 78h3v2h-3ZM290 84h3v2h-3ZM348 62h2v2h-2ZM371 83h3v2h-3ZM394 58h2v2h-2ZM396 79h3v2h-3ZM401 73h3v2h-3ZM419 50h2v2h-2ZM458 56h2v2h-2ZM470 80h3v2h-3ZM506 52h2v2h-2ZM508 73h3v2h-3ZM513 73h3v2h-3ZM545 72h3v2h-3ZM545 84h3v2h-3ZM567 72h3v2h-3ZM597 66h2v2h-2ZM594 81h3v2h-3ZM599 81h3v2h-3ZM604 81h3v2h-3ZM609 81h3v2h-3ZM636 55h2v2h-2ZM633 70h3v2h-3ZM633 76h3v2h-3ZM661 79h3v2h-3ZM661 85h3v2h-3ZM677 68h2v2h-2ZM697 74h3v2h-3ZM715 81h3v2h-3ZM731 52h2v2h-2ZM728 73h3v2h-3ZM728 85h3v2h-3ZM746 79h3v2h-3ZM751 85h3v2h-3ZM768 47h2v2h-2ZM765 62h3v2h-3ZM785 72h3v2h-3ZM801 75h3v2h-3ZM814 63h3v2h-3ZM814 81h3v2h-3ZM814 87h3v2h-3ZM838 62h3v2h-3ZM838 68h3v2h-3ZM896 62h2v2h-2ZM893 83h3v2h-3ZM920 74h3v2h-3ZM935 50h2v2h-2ZM932 83h3v2h-3ZM952 50h2v2h-2ZM949 65h3v2h-3ZM949 77h3v2h-3ZM974 54h2v2h-2ZM971 75h3v2h-3ZM984 71h3v2h-3ZM989 65h3v2h-3ZM989 71h3v2h-3ZM1008 74h3v2h-3ZM1022 74h3v2h-3ZM1022 80h3v2h-3Z"/><path fill="#a66091" d="M-2 74h3v2h-3ZM3 86h3v2h-3ZM95 87h3v2h-3ZM105 87h3v2h-3ZM115 75h3v2h-3ZM115 87h3v2h-3ZM129 75h3v2h-3ZM146 80h3v2h-3ZM146 86h3v2h-3ZM151 68h3v2h-3ZM168 81h3v2h-3ZM204 88h3v2h-3ZM267 76h3v2h-3ZM285 78h3v2h-3ZM355 83h3v2h-3ZM360 77h3v2h-3ZM371 71h3v2h-3ZM391 73h3v2h-3ZM431 77h3v2h-3ZM446 83h3v2h-3ZM455 71h3v2h-3ZM503 67h3v2h-3ZM513 79h3v2h-3ZM525 73h3v2h-3ZM540 72h3v2h-3ZM618 86h3v2h-3ZM633 88h3v2h-3ZM656 79h3v2h-3ZM674 83h3v2h-3ZM679 83h3v2h-3ZM684 83h3v2h-3ZM728 79h3v2h-3ZM765 68h3v2h-3ZM765 80h3v2h-3ZM765 86h3v2h-3ZM801 81h3v2h-3ZM814 69h3v2h-3ZM824 69h3v2h-3ZM879 84h3v2h-3ZM903 83h3v2h-3ZM959 71h3v2h-3ZM971 81h3v2h-3ZM989 83h3v2h-3ZM1008 86h3v2h-3ZM1013 74h3v2h-3ZM1027 74h3v2h-3ZM1027 80h3v2h-3Z"/><path fill="#79549d" d="M22 84h3v2h-3ZM54 83h3v2h-3ZM85 87h3v2h-3ZM151 74h3v2h-3ZM181 82h3v2h-3ZM204 76h3v2h-3ZM204 82h3v2h-3ZM209 82h3v2h-3ZM235 62h3v2h-3ZM235 68h3v2h-3ZM285 84h3v2h-3ZM309 82h3v2h-3ZM314 82h3v2h-3ZM330 85h3v2h-3ZM355 77h3v2h-3ZM401 85h3v2h-3ZM416 71h3v2h-3ZM431 83h3v2h-3ZM525 79h3v2h-3ZM557 66h3v2h-3ZM562 72h3v2h-3ZM567 66h3v2h-3ZM567 78h3v2h-3ZM581 79h3v2h-3ZM656 85h3v2h-3ZM697 68h3v2h-3ZM702 68h3v2h-3ZM741 73h3v2h-3ZM770 80h3v2h-3ZM785 66h3v2h-3ZM790 72h3v2h-3ZM819 69h3v2h-3ZM824 75h3v2h-3ZM824 81h3v2h-3ZM858 74h3v2h-3ZM858 80h3v2h-3ZM874 78h3v2h-3ZM893 77h3v2h-3ZM898 83h3v2h-3ZM915 74h3v2h-3ZM915 86h3v2h-3ZM920 86h3v2h-3ZM937 71h3v2h-3ZM954 71h3v2h-3ZM954 83h3v2h-3ZM984 83h3v2h-3ZM999 77h3v2h-3ZM1032 86h3v2h-3Z"/><path fill="#181737" d="M0 89H1024V95H0Z"/><defs>
+<pattern id="runner-stone" width="172" height="17" patternUnits="userSpaceOnUse" y="95">
+<path fill="#201939" d="M0 0H172V17H0Z"/>
+<path fill="#855294" d="M0 0H172V5H86V8H70V5H53V9H44V5H16V7H10V5H0Z"/>
+<path fill="#ffae88" d="M0 0H172V2H0Z"/>
+<path fill="#54397b" d="M3 9h4v3H3ZM28 7h9v3h-9ZM58 13h5v3h-5ZM92 8h13v3H92ZM128 9h6v4h-6ZM148 6h12v3h-12Z"/>
+<path fill="#ffdf9a" d="M8 0h22v2H8ZM42 0h9v2h-9ZM89 0h15v2H89Z"/>
+</pattern>
+<g id="runner-shards"><g transform="translate(308 95)">
+<path fill="#15122e" d="M-14 0V-12H-8V-9H-6V-17H-4V-21H-2V-23H2V-21H4V-17H6V-10H9V-13H14V0Z"/>
+<path fill="#ff965b" d="M-5-2V-15L0-21L5-15V-2ZM-12-10L-7-7V-2H-10ZM7-7L12-11L11-2H7Z"/>
+<path fill="#e85169" d="M0-20L5-15V-2H0ZM-12-10L-9-5V-2H-11ZM12-11L11-2H8Z"/>
+<path fill="#fff099" d="M-5-15L0-21L3-17L0-18L-3-14V-9H-5ZM-12-10L-7-7V-5ZM7-7L12-11L8-5Z"/>
+<use href="#runner-spark" x="8" y="-21" class="runner-star" fill="#ffeabe"/></g><g transform="translate(652 95)">
+<path fill="#15122e" d="M-14 0V-12H-8V-9H-6V-17H-4V-21H-2V-23H2V-21H4V-17H6V-10H9V-13H14V0Z"/>
+<path fill="#b777ff" d="M-5-2V-15L0-21L5-15V-2ZM-12-10L-7-7V-2H-10ZM7-7L12-11L11-2H7Z"/>
+<path fill="#6c50d9" d="M0-20L5-15V-2H0ZM-12-10L-9-5V-2H-11ZM12-11L11-2H8Z"/>
+<path fill="#ffcaff" d="M-5-15L0-21L3-17L0-18L-3-14V-9H-5ZM-12-10L-7-7V-5ZM7-7L12-11L8-5Z"/>
+<use href="#runner-spark" x="8" y="-21" class="runner-star" fill="#ffeabe"/></g><g transform="translate(996 95)">
+<path fill="#15122e" d="M-14 0V-12H-8V-9H-6V-17H-4V-21H-2V-23H2V-21H4V-17H6V-10H9V-13H14V0Z"/>
+<path fill="#ff77ac" d="M-5-2V-15L0-21L5-15V-2ZM-12-10L-7-7V-2H-10ZM7-7L12-11L11-2H7Z"/>
+<path fill="#c93b85" d="M0-20L5-15V-2H0ZM-12-10L-9-5V-2H-11ZM12-11L11-2H8Z"/>
+<path fill="#ffdc97" d="M-5-15L0-21L3-17L0-18L-3-14V-9H-5ZM-12-10L-7-7V-5ZM7-7L12-11L8-5Z"/>
+<use href="#runner-spark" x="8" y="-21" class="runner-star" fill="#ffeabe"/></g></g></defs>
+<g class="runner-track"><path fill="url(#runner-stone)" d="M0 95H2056V112H0Z"/>
+<use href="#runner-shards"/><use href="#runner-shards" x="1032"/></g><g transform="translate(136 95)">
+<path fill="#160f2d" opacity=".7" d="M-23-1h46v3h-46Z"/>
+<g class="runner-contact" fill="#ffca99">
+<path class="runner-dust" d="M-20-5h6v3h-6ZM-26-8h3v3h-3Z"/>
+<path class="runner-dust" d="M-22-3h5v2h-5ZM-18-6h3v2h-3Z"/>
+</g>
+<g class="runner-jump"><g transform="translate(-45 -63) scale(3)">
+<defs><path id="runner-reach" d="M14 14h4v1h1v2h-1v1h2v2h-5v-3h-1Z" stroke="#10182f" stroke-width="1.6" paint-order="stroke" fill="currentColor"/><path id="runner-plant" d="M13 13h4v3h-1v2h1v2h-5v-2h1Z" stroke="#10182f" stroke-width="1.6" paint-order="stroke" fill="currentColor"/><path id="runner-push" d="M13 13h4v4h-3v1h-2v1H8v-3h2v1h1v-1h2Z" stroke="#10182f" stroke-width="1.6" paint-order="stroke" fill="currentColor"/><path id="runner-fold" d="M13 13h5v4h-2v1h-3v-1h-2v-2h2Z" stroke="#10182f" stroke-width="1.6" paint-order="stroke" fill="currentColor"/></defs><g class="runner-contact"><g class="runner-step" opacity="1"><use href="#runner-reach" x="2" color="#18798a"/><use href="#runner-push" color="#36b8ad"/></g><g class="runner-step" opacity="0"><use href="#runner-plant" x="2" color="#18798a"/><use href="#runner-fold" color="#36b8ad"/></g><g class="runner-step" opacity="0"><use href="#runner-push" x="2" color="#18798a"/><use href="#runner-reach" color="#36b8ad"/></g><g class="runner-step" opacity="0"><use href="#runner-fold" x="2" color="#18798a"/><use href="#runner-plant" color="#36b8ad"/></g></g><g class="runner-flight" opacity="0"><use href="#runner-reach" x="1" y="-1" color="#18798a"/><use href="#runner-push" color="#36b8ad"/></g>
+<g class="runner-bob">
+<g class="runner-tail">
+<path fill="#10182f" d="M0 8h2v1h2v1h2v1h6v6H8v-1H6v-1H4v-1H3v-1H2v-1H1v-2H0Z"/>
+<path fill="#5cdec1" d="M2 10h2v1h2v1h6v4H8v-1H6v-1H4v-1H3v-1H2Z"/>
+<path fill="#289b9b" d="M4 13h3v1h5v2H8v-1H6v-1H4Z"/>
+</g>
+<path fill="#10182f" d="M7 12V9h2V7h2V6h2V4h3V2h2V1h2V0h6v1h2v2h3v1h1v1h1v4h-1v1h-2v1h-7v1h2v2h-2v-1h-1v2h-1v1h-1v1h-2v1h-6v-1H9v-1H8v-2H7Z"/>
+<path fill="#ff876a" d="M8 11v-1h2V8h2V7h2V5h2v6Z"/>
+<path fill="#ffe596" d="M8 10h1v1H8Zm3-2h1v1h-1Zm3-3h1v1h-1Z"/>
+<path fill="#45ceb4" d="M8 12h2v-2h2V9h2V7h2V5h1V3h2V2h2V1h5v1h1v2h4v1h1v4h-2v1h-8v2h-1v3h-1v1h-2v1h-6v-1H9v-1H8Z"/>
+<path fill="#89fbd3" d="M9 12h1v-2h2V9h2V7h2V5h1V3h2V2h2V1h5v1h1v2h4v1h1v3H21v1h-3v2h-2v2H9Z"/>
+<path fill="#ddffde" d="M17 4h2V3h2V2h4v1h-4v1h-2v1h-2Zm10 0h3v1h-3Z"/>
+<path fill="#26a7a6" d="M10 12h2v1h-2Zm3-2h2v1h-2Zm2-2h1v1h-1Zm-6 7h3v1h3v1h-3v-1H9Z"/>
+<path fill="#ffdf9c" d="M15 16h2v-1h1v-2h1v-2h1v-1h2V9h8v1h-8v2h-1v3h-1v1h-2v1h-3Z"/>
+<path fill="#fff6c9" d="M18 15v-2h1v-2h2v2h-1v2Z"/>
+<path fill="#10182f" d="M20 6h4v1h-4Zm5 1h1v1h6v1h-6V8h-1Zm5-2h1v1h-1Z"/>
+<g class="runner-blink">
+<path fill="#f4fff0" d="M19 4h1V3h3v1h1v3h-1v1h-3V7h-1Z"/>
+<path fill="#10213c" d="M20 4h3v1h1v2h-1v1h-2V7h-1Z"/>
+<path fill="#ffffff" d="M21 5h1v1h-1Z"/>
+<path fill="#3dbec5" d="M22 7h1v1h-1Z"/></g>
+<path fill="#ff9581" d="M18 8h3v1h-3Z"/>
+<path fill="#fffce5" d="M27 9h1v1h-1Z"/>
+<path fill="#117785" d="M18 11h1v1h2v1h2v1h-3v-1h-2Z"/>
+<path fill="#68e7bd" d="M19 11h2v1h2v1h-2v-1h-2Z"/>
+</g></g></g></g></g></g>
+<text x="55" y="143">Jan</text>
+<text x="145" y="143">Feb</text>
+<text x="217" y="143">Mar</text>
+<text x="289" y="143">Apr</text>
+<text x="361" y="143">May</text>
+<text x="451" y="143">Jun</text>
+<text x="523" y="143">Jul</text>
+<text x="595" y="143">Aug</text>
+<text x="685" y="143">Sep</text>
+<text x="757" y="143">Oct</text>
+<text x="847" y="143">Nov</text>
+<text x="919" y="143">Dec</text>
+<use href="#cell" x="44" y="165" fill="#323454"/>
+<use href="#cell" x="44" y="183" fill="#323454"/>
+<use href="#cell" x="44" y="201" fill="#323454"/>
+<use href="#cell" x="44" y="219" fill="#323454"/>
+<use href="#cell" x="44" y="237" fill="#323454"/>
+<use href="#cell" x="44" y="255" fill="#323454"/>
+<use href="#cell" x="44" y="273" fill="#323454"/>
+<use href="#cell" x="62" y="165" fill="#323454"/>
+<use href="#cell" x="62" y="183" fill="#323454"/>
+<use href="#cell" x="62" y="201" fill="#323454"/>
+<use href="#cell" x="62" y="219" fill="#323454"/>
+<use href="#cell" x="62" y="237" fill="#323454"/>
+<use href="#cell" x="62" y="255" fill="#323454"/>
+<use href="#cell" x="62" y="273" fill="#323454"/>
+<use href="#cell" x="80" y="165" fill="#323454"/>
+<use href="#cell" x="80" y="183" fill="#323454"/>
+<use href="#cell" x="80" y="201" fill="#323454"/>
+<use href="#cell" x="80" y="219" fill="#323454"/>
+<use href="#cell" x="80" y="237" fill="#323454"/>
+<use href="#cell" x="80" y="255" fill="#323454"/>
+<use href="#cell" x="80" y="273" fill="#323454"/>
+<use href="#cell" x="98" y="165" fill="#323454"/>
+<use href="#cell" x="98" y="183" fill="#323454"/>
+<use href="#cell" x="98" y="201" fill="#323454"/>
+<use href="#cell" x="98" y="219" fill="#323454"/>
+<use href="#cell" x="98" y="237" fill="#323454"/>
+<use href="#cell" x="98" y="255" fill="#323454"/>
+<use href="#cell" x="98" y="273" fill="#323454"/>
+<use href="#cell" x="116" y="165" fill="#323454"/>
+<use href="#cell" x="116" y="183" fill="#323454"/>
+<use href="#cell" x="116" y="201" fill="#323454"/>
+<use href="#cell" x="116" y="219" fill="#323454"/>
+<use href="#cell" x="116" y="237" fill="#323454"/>
+<use href="#cell" x="116" y="255" fill="#323454"/>
+<use href="#cell" x="116" y="273" fill="#323454"/>
+<use href="#cell" x="134" y="165" fill="#323454"/>
+<use href="#cell" x="134" y="183" fill="#323454"/>
+<use href="#cell" x="134" y="201" fill="#323454"/>
+<use href="#cell" x="134" y="219" fill="#323454"/>
+<use href="#cell" x="134" y="237" fill="#323454"/>
+<use href="#cell" x="134" y="255" fill="#323454"/>
+<use href="#cell" x="134" y="273" fill="#323454"/>
+<use href="#cell" x="152" y="165" fill="#323454"/>
+<use href="#cell" x="152" y="183" fill="#323454"/>
+<use href="#cell" x="152" y="201" fill="#323454"/>
+<use href="#cell" x="152" y="219" fill="#323454"/>
+<use href="#cell" x="152" y="237" fill="#323454"/>
+<use href="#cell" x="152" y="255" fill="#323454"/>
+<use href="#cell" x="152" y="273" fill="#323454"/>
+<use href="#cell" x="170" y="165" fill="#323454"/>
+<use href="#cell" x="170" y="183" fill="#323454"/>
+<use href="#cell" x="170" y="201" fill="#323454"/>
+<use href="#cell" x="170" y="219" fill="#323454"/>
+<use href="#cell" x="170" y="237" fill="#323454"/>
+<use href="#cell" x="170" y="255" fill="#323454"/>
+<use href="#cell" x="170" y="273" fill="#323454"/>
+<use href="#cell" x="188" y="165" fill="#323454"/>
+<use href="#cell" x="188" y="183" fill="#323454"/>
+<use href="#cell" x="188" y="201" fill="#323454"/>
+<use href="#cell" x="188" y="219" fill="#323454"/>
+<use href="#cell" x="188" y="237" fill="#323454"/>
+<use href="#cell" x="188" y="255" fill="#323454"/>
+<use href="#cell" x="188" y="273" fill="#323454"/>
+<use href="#cell" x="206" y="165" fill="#323454"/>
+<use href="#cell" x="206" y="183" fill="#323454"/>
+<use href="#cell" x="206" y="201" fill="#323454"/>
+<use href="#cell" x="206" y="219" fill="#323454"/>
+<use href="#cell" x="206" y="237" fill="#323454"/>
+<use href="#cell" x="206" y="255" fill="#323454"/>
+<use href="#cell" x="206" y="273" fill="#323454"/>
+<use href="#cell" x="224" y="165" fill="#323454"/>
+<use href="#cell" x="224" y="183" fill="#323454"/>
+<use href="#cell" x="224" y="201" fill="#323454"/>
+<use href="#cell" x="224" y="219" fill="#323454"/>
+<use href="#cell" x="224" y="237" fill="#323454"/>
+<use href="#cell" x="224" y="255" fill="#323454"/>
+<use href="#cell" x="224" y="273" fill="#323454"/>
+<use href="#cell" x="242" y="165" fill="#323454"/>
+<use href="#cell" x="242" y="183" fill="#323454"/>
+<use href="#cell" x="242" y="201" fill="#323454"/>
+<use href="#cell" x="242" y="219" fill="#323454"/>
+<use href="#cell" x="242" y="237" fill="#323454"/>
+<use href="#cell" x="242" y="255" fill="#323454"/>
+<use href="#cell" x="242" y="273" fill="#323454"/>
+<use href="#cell" x="260" y="165" fill="#323454"/>
+<use href="#cell" x="260" y="183" fill="#323454"/>
+<use href="#cell" x="260" y="201" fill="#323454"/>
+<use href="#cell" x="260" y="219" fill="#323454"/>
+<use href="#cell" x="260" y="237" fill="#323454"/>
+<use href="#cell" x="260" y="255" fill="#323454"/>
+<use href="#cell" x="260" y="273" fill="#323454"/>
+<use href="#cell" x="278" y="165" fill="#323454"/>
+<use href="#cell" x="278" y="183" fill="#323454"/>
+<use href="#cell" x="278" y="201" fill="#323454"/>
+<use href="#cell" x="278" y="219" fill="#323454"/>
+<use href="#cell" x="278" y="237" fill="#323454"/>
+<use href="#cell" x="278" y="255" fill="#323454"/>
+<use href="#cell" x="278" y="273" fill="#323454"/>
+<use href="#cell" x="296" y="165" fill="#323454"/>
+<use href="#cell" x="296" y="183" fill="#323454"/>
+<use href="#cell" x="296" y="201" fill="#323454"/>
+<use href="#cell" x="296" y="219" fill="#323454"/>
+<use href="#cell" x="296" y="237" fill="#323454"/>
+<use href="#cell" x="296" y="255" fill="#323454"/>
+<use href="#cell" x="296" y="273" fill="#323454"/>
+<use href="#cell" x="314" y="165" fill="#323454"/>
+<use href="#cell" x="314" y="183" fill="#323454"/>
+<use href="#cell" x="314" y="201" fill="#323454"/>
+<use href="#cell" x="314" y="219" fill="#323454"/>
+<use href="#cell" x="314" y="237" fill="#323454"/>
+<use href="#cell" x="314" y="255" fill="#323454"/>
+<use href="#cell" x="314" y="273" fill="#323454"/>
+<use href="#cell" x="332" y="165" fill="#323454"/>
+<use href="#cell" x="332" y="183" fill="#323454"/>
+<use href="#cell" x="332" y="201" fill="#323454"/>
+<use href="#cell" x="332" y="219" fill="#323454"/>
+<use href="#cell" x="332" y="237" fill="#323454"/>
+<use href="#cell" x="332" y="255" fill="#323454"/>
+<use href="#cell" x="332" y="273" fill="#323454"/>
+<use href="#cell" x="350" y="165" fill="#323454"/>
+<use href="#cell" x="350" y="183" fill="#323454"/>
+<use href="#cell" x="350" y="201" fill="#323454"/>
+<use href="#cell" x="350" y="219" fill="#323454"/>
+<use href="#cell" x="350" y="237" fill="#323454"/>
+<use href="#cell" x="350" y="255" fill="#323454"/>
+<use href="#cell" x="350" y="273" fill="#323454"/>
+<use href="#cell" x="368" y="165" fill="#323454"/>
+<use href="#cell" x="368" y="183" fill="#323454"/>
+<use href="#cell" x="368" y="201" fill="#323454"/>
+<use href="#cell" x="368" y="219" fill="#323454"/>
+<use href="#cell" x="368" y="237" fill="#323454"/>
+<use href="#cell" x="368" y="255" fill="#323454"/>
+<use href="#cell" x="368" y="273" fill="#323454"/>
+<use href="#cell" x="386" y="165" fill="#323454"/>
+<use href="#cell" x="386" y="183" fill="#323454"/>
+<use href="#cell" x="386" y="201" fill="#323454"/>
+<use href="#cell" x="386" y="219" fill="#323454"/>
+<use href="#cell" x="386" y="237" fill="#323454"/>
+<use href="#cell" x="386" y="255" fill="#323454"/>
+<use href="#cell" x="386" y="273" fill="#323454"/>
+<use href="#cell" x="404" y="165" fill="#323454"/>
+<use href="#cell" x="404" y="183" fill="#323454"/>
+<use href="#cell" x="404" y="201" fill="#323454"/>
+<use href="#cell" x="404" y="219" fill="#323454"/>
+<use href="#cell" x="404" y="237" fill="#323454"/>
+<use href="#cell" x="404" y="255" fill="#323454"/>
+<use href="#cell" x="404" y="273" fill="#323454"/>
+<use href="#cell" x="422" y="165" fill="#323454"/>
+<use href="#cell" x="422" y="183" fill="#323454"/>
+<use href="#cell" x="422" y="201" fill="#323454"/>
+<use href="#cell" x="422" y="219" fill="#323454"/>
+<use href="#cell" x="422" y="237" fill="#323454"/>
+<use href="#cell" x="422" y="255" fill="#323454"/>
+<use href="#cell" x="422" y="273" fill="#323454"/>
+<use href="#cell" x="440" y="165" fill="#323454"/>
+<use href="#cell" x="440" y="183" fill="#323454"/>
+<use href="#cell" x="440" y="201" fill="#323454"/>
+<use href="#cell" x="440" y="219" fill="#323454"/>
+<use href="#cell" x="440" y="237" fill="#323454"/>
+<use href="#cell" x="440" y="255" fill="#323454"/>
+<use href="#cell" x="440" y="273" fill="#323454"/>
+<use href="#cell" x="458" y="165" fill="#323454"/>
+<use href="#cell" x="458" y="183" fill="#323454"/>
+<use href="#cell" x="458" y="201" fill="#323454"/>
+<use href="#cell" x="458" y="219" fill="#323454"/>
+<use href="#cell" x="458" y="237" fill="#323454"/>
+<use href="#cell" x="458" y="255" fill="#323454"/>
+<use href="#cell" x="458" y="273" fill="#323454"/>
+<use href="#cell" x="476" y="165" fill="#323454"/>
+<use href="#cell" x="476" y="183" fill="#323454"/>
+<use href="#cell" x="476" y="201" fill="#323454"/>
+<use href="#cell" x="476" y="219" fill="#323454"/>
+<use href="#cell" x="476" y="237" fill="#323454"/>
+<use href="#cell" x="476" y="255" fill="#323454"/>
+<use href="#cell" x="476" y="273" fill="#323454"/>
+<use href="#cell" x="494" y="165" fill="#323454"/>
+<use href="#cell" x="494" y="183" fill="#323454"/>
+<use href="#cell" x="494" y="201" fill="#323454"/>
+<use href="#cell" x="494" y="219" fill="#323454"/>
+<use href="#cell" x="494" y="237" fill="#323454"/>
+<use href="#cell" x="494" y="255" fill="#323454"/>
+<use href="#cell" x="494" y="273" fill="#323454"/>
+<use href="#cell" x="494" y="273" fill="#9ef6c7"><title>2026-06-20 · 32</title></use>
+<use href="#cell" x="512" y="165" fill="#323454"/>
+<use href="#cell" x="512" y="165" fill="#2d929b"><title>2026-06-21 · 5</title></use>
+<use href="#cell" x="512" y="183" fill="#323454"/>
+<use href="#cell" x="512" y="201" fill="#323454"/>
+<use href="#cell" x="512" y="219" fill="#323454"/>
+<use href="#cell" x="512" y="237" fill="#323454"/>
+<use href="#cell" x="512" y="255" fill="#323454"/>
+<use href="#cell" x="512" y="273" fill="#323454"/>
+<use href="#cell" x="530" y="165" fill="#323454"/>
+<use href="#cell" x="530" y="183" fill="#323454"/>
+<use href="#cell" x="530" y="201" fill="#323454"/>
+<use href="#cell" x="530" y="219" fill="#323454"/>
+<use href="#cell" x="530" y="219" fill="#9ef6c7"><title>2026-07-01 · 22</title></use>
+<use href="#cell" x="530" y="237" fill="#323454"/>
+<use href="#cell" x="530" y="237" fill="#385e81"><title>2026-07-02 · 1</title></use>
+<use href="#cell" x="530" y="255" fill="#323454"/>
+<use href="#cell" x="530" y="273" fill="#323454"/>
+<use href="#cell" x="548" y="165" fill="#323454"/>
+<use href="#cell" x="548" y="183" fill="#323454"/>
+<use href="#cell" x="548" y="201" fill="#323454"/>
+<use href="#cell" x="548" y="219" fill="#323454"/>
+<use href="#cell" x="548" y="237" fill="#323454"/>
+<use href="#cell" x="548" y="255" fill="#323454"/>
+<use href="#cell" x="548" y="273" fill="#323454"/>
+<use href="#cell" x="566" y="165" fill="#323454"/>
+<use href="#cell" x="566" y="183" fill="#323454"/>
+<use href="#cell" x="566" y="201" fill="#323454"/>
+<use href="#cell" x="566" y="219" fill="#323454"/>
+<use href="#cell" x="566" y="237" fill="#323454"/>
+<use href="#cell" x="566" y="255" fill="#323454"/>
+<use href="#cell" x="566" y="273" fill="#323454"/>
+<use href="#cell" x="584" y="165" fill="#323454"/>
+<use href="#cell" x="584" y="183" fill="#323454"/>
+<use href="#cell" x="584" y="201" fill="#323454"/>
+<use href="#cell" x="584" y="219" fill="#323454"/>
+<use href="#cell" x="584" y="237" fill="#323454"/>
+<use href="#cell" x="584" y="255" fill="#323454"/>
+<use href="#cell" x="584" y="273" fill="#323454"/>
+<use href="#cell" x="602" y="165" fill="#323454"/>
+<use href="#cell" x="602" y="183" fill="#323454"/>
+<use href="#cell" x="602" y="201" fill="#323454"/>
+<use href="#cell" x="602" y="219" fill="#323454"/>
+<use href="#cell" x="602" y="237" fill="#323454"/>
+<use href="#cell" x="602" y="255" fill="#323454"/>
+<use href="#cell" x="602" y="273" fill="#323454"/>
+<use href="#cell" x="620" y="165" fill="#323454"/>
+<use href="#cell" x="620" y="183" fill="#323454"/>
+<use href="#cell" x="620" y="201" fill="#323454"/>
+<use href="#cell" x="620" y="219" fill="#323454"/>
+<use href="#cell" x="620" y="237" fill="#323454"/>
+<use href="#cell" x="620" y="255" fill="#323454"/>
+<use href="#cell" x="620" y="273" fill="#323454"/>
+<use href="#cell" x="638" y="165" fill="#323454"/>
+<use href="#cell" x="638" y="183" fill="#323454"/>
+<use href="#cell" x="638" y="201" fill="#323454"/>
+<use href="#cell" x="638" y="219" fill="#323454"/>
+<use href="#cell" x="638" y="237" fill="#323454"/>
+<use href="#cell" x="638" y="255" fill="#323454"/>
+<use href="#cell" x="638" y="273" fill="#323454"/>
+<use href="#cell" x="656" y="165" fill="#323454"/>
+<use href="#cell" x="656" y="183" fill="#323454"/>
+<use href="#cell" x="656" y="201" fill="#323454"/>
+<use href="#cell" x="656" y="219" fill="#323454"/>
+<use href="#cell" x="656" y="237" fill="#323454"/>
+<use href="#cell" x="656" y="255" fill="#323454"/>
+<use href="#cell" x="656" y="273" fill="#323454"/>
+<use href="#cell" x="674" y="165" fill="#323454"/>
+<use href="#cell" x="674" y="183" fill="#323454"/>
+<use href="#cell" x="674" y="201" fill="#323454"/>
+<use href="#cell" x="674" y="219" fill="#323454"/>
+<use href="#cell" x="674" y="237" fill="#323454"/>
+<use href="#cell" x="674" y="255" fill="#323454"/>
+<use href="#cell" x="674" y="273" fill="#323454"/>
+<use href="#cell" x="692" y="165" fill="#323454"/>
+<use href="#cell" x="692" y="183" fill="#323454"/>
+<use href="#cell" x="692" y="201" fill="#323454"/>
+<use href="#cell" x="692" y="219" fill="#323454"/>
+<use href="#cell" x="692" y="237" fill="#323454"/>
+<use href="#cell" x="692" y="255" fill="#323454"/>
+<use href="#cell" x="692" y="273" fill="#323454"/>
+<use href="#cell" x="710" y="165" fill="#323454"/>
+<use href="#cell" x="710" y="183" fill="#323454"/>
+<use href="#cell" x="710" y="201" fill="#323454"/>
+<use href="#cell" x="710" y="219" fill="#323454"/>
+<use href="#cell" x="710" y="237" fill="#323454"/>
+<use href="#cell" x="710" y="255" fill="#323454"/>
+<use href="#cell" x="710" y="273" fill="#323454"/>
+<use href="#cell" x="728" y="165" fill="#323454"/>
+<use href="#cell" x="728" y="183" fill="#323454"/>
+<use href="#cell" x="728" y="201" fill="#323454"/>
+<use href="#cell" x="728" y="219" fill="#323454"/>
+<use href="#cell" x="728" y="237" fill="#323454"/>
+<use href="#cell" x="728" y="255" fill="#323454"/>
+<use href="#cell" x="728" y="273" fill="#323454"/>
+<use href="#cell" x="746" y="165" fill="#323454"/>
+<use href="#cell" x="746" y="183" fill="#323454"/>
+<use href="#cell" x="746" y="201" fill="#323454"/>
+<use href="#cell" x="746" y="219" fill="#323454"/>
+<use href="#cell" x="746" y="237" fill="#323454"/>
+<use href="#cell" x="746" y="255" fill="#323454"/>
+<use href="#cell" x="746" y="273" fill="#323454"/>
+<use href="#cell" x="764" y="165" fill="#323454"/>
+<use href="#cell" x="764" y="183" fill="#323454"/>
+<use href="#cell" x="764" y="201" fill="#323454"/>
+<use href="#cell" x="764" y="219" fill="#323454"/>
+<use href="#cell" x="764" y="219" fill="#2d929b"><title>2026-09-30 · 3</title></use>
+<use href="#cell" x="764" y="237" fill="#323454"/>
+<use href="#cell" x="764" y="237" fill="#9ef6c7"><title>2026-10-01 · 10</title></use>
+<use href="#cell" x="764" y="255" fill="#323454"/>
+<use href="#cell" x="764" y="273" fill="#323454"/>
+<use href="#cell" x="782" y="165" fill="#323454"/>
+<use href="#cell" x="782" y="183" fill="#323454"/>
+<use href="#cell" x="782" y="201" fill="#323454"/>
+<use href="#cell" x="782" y="219" fill="#323454"/>
+<use href="#cell" x="782" y="237" fill="#323454"/>
+<use href="#cell" x="782" y="255" fill="#323454"/>
+<use href="#cell" x="782" y="273" fill="#323454"/>
+<use href="#cell" x="800" y="165" fill="#323454"/>
+<use href="#cell" x="800" y="183" fill="#323454"/>
+<use href="#cell" x="800" y="201" fill="#323454"/>
+<use href="#cell" x="800" y="219" fill="#323454"/>
+<use href="#cell" x="800" y="237" fill="#323454"/>
+<use href="#cell" x="800" y="255" fill="#323454"/>
+<use href="#cell" x="800" y="273" fill="#323454"/>
+<use href="#cell" x="818" y="165" fill="#323454"/>
+<use href="#cell" x="818" y="183" fill="#323454"/>
+<use href="#cell" x="818" y="201" fill="#323454"/>
+<use href="#cell" x="818" y="219" fill="#323454"/>
+<use href="#cell" x="818" y="237" fill="#323454"/>
+<use href="#cell" x="818" y="255" fill="#323454"/>
+<use href="#cell" x="818" y="273" fill="#323454"/>
+<use href="#cell" x="836" y="165" fill="#323454"/>
+<use href="#cell" x="836" y="183" fill="#323454"/>
+<use href="#cell" x="836" y="201" fill="#323454"/>
+<use href="#cell" x="836" y="219" fill="#323454"/>
+<use href="#cell" x="836" y="237" fill="#323454"/>
+<use href="#cell" x="836" y="255" fill="#323454"/>
+<use href="#cell" x="836" y="273" fill="#323454"/>
+<use href="#cell" x="854" y="165" fill="#323454"/>
+<use href="#cell" x="854" y="183" fill="#323454"/>
+<use href="#cell" x="854" y="201" fill="#323454"/>
+<use href="#cell" x="854" y="219" fill="#323454"/>
+<use href="#cell" x="854" y="237" fill="#323454"/>
+<use href="#cell" x="854" y="255" fill="#323454"/>
+<use href="#cell" x="854" y="273" fill="#323454"/>
+<use href="#cell" x="872" y="165" fill="#323454"/>
+<use href="#cell" x="872" y="183" fill="#323454"/>
+<use href="#cell" x="872" y="201" fill="#323454"/>
+<use href="#cell" x="872" y="219" fill="#323454"/>
+<use href="#cell" x="872" y="219" fill="#385e81"><title>2026-11-11 · 1</title></use>
+<use href="#cell" x="872" y="237" fill="#323454"/>
+<use href="#cell" x="872" y="237" fill="#3bceb1"><title>2026-11-12 · 7</title></use>
+<use href="#cell" x="872" y="255" fill="#323454"/>
+<use href="#cell" x="872" y="273" fill="#323454"/>
+<use href="#cell" x="890" y="165" fill="#323454"/>
+<use href="#cell" x="890" y="183" fill="#323454"/>
+<use href="#cell" x="890" y="201" fill="#323454"/>
+<use href="#cell" x="890" y="219" fill="#323454"/>
+<use href="#cell" x="890" y="237" fill="#323454"/>
+<use href="#cell" x="890" y="255" fill="#323454"/>
+<use href="#cell" x="890" y="273" fill="#323454"/>
+<use href="#cell" x="908" y="165" fill="#323454"/>
+<use href="#cell" x="908" y="183" fill="#323454"/>
+<use href="#cell" x="908" y="201" fill="#323454"/>
+<use href="#cell" x="908" y="219" fill="#323454"/>
+<use href="#cell" x="908" y="237" fill="#323454"/>
+<use href="#cell" x="908" y="255" fill="#323454"/>
+<use href="#cell" x="908" y="273" fill="#323454"/>
+<use href="#cell" x="926" y="165" fill="#323454"/>
+<use href="#cell" x="926" y="183" fill="#323454"/>
+<use href="#cell" x="926" y="201" fill="#323454"/>
+<use href="#cell" x="926" y="219" fill="#323454"/>
+<use href="#cell" x="926" y="237" fill="#323454"/>
+<use href="#cell" x="926" y="255" fill="#323454"/>
+<use href="#cell" x="926" y="273" fill="#323454"/>
+<use href="#cell" x="944" y="165" fill="#323454"/>
+<use href="#cell" x="944" y="183" fill="#323454"/>
+<use href="#cell" x="944" y="201" fill="#323454"/>
+<use href="#cell" x="944" y="219" fill="#323454"/>
+<use href="#cell" x="944" y="237" fill="#323454"/>
+<use href="#cell" x="944" y="255" fill="#323454"/>
+<use href="#cell" x="944" y="273" fill="#323454"/>
+<use href="#cell" x="962" y="165" fill="#323454"/>
+<use href="#cell" x="962" y="183" fill="#323454"/>
+<use href="#cell" x="962" y="201" fill="#323454"/>
+<use href="#cell" x="962" y="219" fill="#323454"/>
+<use href="#cell" x="962" y="219" fill="#2d929b"><title>2026-12-16 · 4</title></use>
+<use href="#cell" x="962" y="237" fill="#323454"/>
+<use href="#cell" x="962" y="237" fill="#9ef6c7"><title>2026-12-17 · 10</title></use>
+<use href="#cell" x="962" y="255" fill="#323454"/>
+<use href="#cell" x="962" y="255" fill="#2d929b"><title>2026-12-18 · 4</title></use>
+<use href="#cell" x="962" y="273" fill="#323454"/>
+<use href="#cell" x="962" y="273" fill="#385e81"><title>2026-12-19 · 2</title></use>
+<use href="#cell" x="980" y="165" fill="#323454"/>
+<use href="#cell" x="980" y="165" fill="#9ef6c7"><title>2026-12-20 · 11</title></use>
+<g clip-path="url(#board)">
+<g transform="translate(44,219)">
+<g transform="scale(0.640)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#9284df"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(62,219)">
+<g transform="scale(0.730)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#a488f2"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(80,219)">
+<g transform="scale(0.820)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#bc76de"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(98,219)">
+<g transform="scale(0.910)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#d66dc1"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(116,219)">
+<g transform="scale(1.000)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#f1749f"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(134,219)">
+<g transform="scale(1.000)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#fc7f85"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(152,219)">
+<g transform="scale(1.000)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#ff936b"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(170,219)">
+<g transform="scale(1.000)">
+<rect x="-8" y="-8" width="16" height="16" rx="4" fill="#ffb368"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
+</g></g>
+<g transform="translate(188,219)">
+<g transform="scale(1.000)">
+<path d="M8 0H15L18 3M15 0L18 -3" stroke="#ff7587" stroke-width="2" fill="none"/>
+<rect x="-10" y="-11" width="21" height="22" rx="6" fill="#ffb153" stroke="#281838" stroke-width="1.8"/>
+<rect x="-8" y="-9" width="17" height="16" rx="4" fill="#ffdf81"/>
+<path d="M-6 -7H0" stroke="#fff4c3" stroke-width="2"/>
+<path d="M4 -7V-3M4 3V7" stroke="#251638" stroke-width="3.8"/>
+</g></g>
+</g>
+<text x="37" y="307">Dec 2025 – Dec 2026</text>
+<text x="835" text-anchor="end" y="307">Less</text>
+<use href="#cell" x="854" y="301" fill="#323454"/>
+<use href="#cell" x="872" y="301" fill="#385e81"/>
+<use href="#cell" x="890" y="301" fill="#2d929b"/>
+<use href="#cell" x="908" y="301" fill="#3bceb1"/>
+<use href="#cell" x="926" y="301" fill="#9ef6c7"/>
+<text x="944" y="307">More</text></svg>
