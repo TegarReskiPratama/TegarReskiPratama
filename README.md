@@ -72,12 +72,14 @@ I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Mal
   <img src="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/arcade.svg" width="100%" alt="A pixel dinosaur leaps over crystals while a snake eats each active square in my GitHub contribution calendar.">
 </picture>
 
+<p>
 <a href="https://github.com/TegarReskiPratama/TegarReskiPratama/tree/activity"><picture>
   <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-compact-still.svg">
   <source media="(max-width: 690px)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-compact.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-still.svg">
   <img src="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics.svg" width="100%" alt="GitHub statistics, languages ranked by number of public projects and a 3D map of daily contributions. Open the data table.">
 </picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/nusantara-compact-still.svg">
