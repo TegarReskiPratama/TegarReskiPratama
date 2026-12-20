@@ -42,8 +42,9 @@ def activity(output, stats):
         '# GitHub activity', '',
         f'{days[0][0]} to {days[-1][0]} · {sum(d[1] for d in days):,} public contributions '
         f'on {sum(bool(d[1]) for d in days)} days.', '',
-        f'{stats["repos"]} public repositories · {stats["stars"]} stars on original projects · '
-        f'{stats["followers"]} followers', '',
+        '| Public repositories | Stars on original projects | Followers |',
+        '|---:|---:|---:|',
+        f'| {stats["repos"]} | {stats["stars"]} | {stats["followers"]} |', '',
         '## Languages in public projects', '',
         'Each project counts once per language. Forks and the profile repository are excluded.', '',
         '| Language | Projects | Bytes |', '|---|---:|---:|',

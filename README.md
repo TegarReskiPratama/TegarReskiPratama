@@ -63,6 +63,29 @@ I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Mal
   </tr>
 </table>
 
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity.png"><img src="./assets/activity.gif" width="24" height="24" align="absmiddle" alt=""></picture> &nbsp;GitHub activity</h3>
+
+<picture>
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/arcade-compact-still.svg">
+  <source media="(max-width: 690px)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/arcade-compact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/arcade-still.svg">
+  <img src="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/arcade.svg" width="100%" alt="A pixel dinosaur leaps over crystals while a snake eats each active square in my GitHub contribution calendar.">
+</picture>
+
+<a href="https://github.com/TegarReskiPratama/TegarReskiPratama/tree/activity"><picture>
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-compact-still.svg">
+  <source media="(max-width: 690px)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-compact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics-still.svg">
+  <img src="https://raw.githubusercontent.com/TegarReskiPratama/TegarReskiPratama/activity/metrics.svg" width="100%" alt="GitHub statistics, languages ranked by number of public projects and a 3D map of daily contributions. Open the data table.">
+</picture></a>
+
+<picture>
+  <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/nusantara-compact-still.svg">
+  <source media="(max-width: 690px)" srcset="./assets/nusantara-compact.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nusantara-still.svg">
+  <img src="./assets/nusantara.svg" width="100%" alt="Malang, East Java, on a pixel map of Indonesia.">
+</picture>
+
 <picture>
   <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/malang-compact.png">
   <source media="(max-width: 690px)" srcset="./assets/malang-compact.gif">

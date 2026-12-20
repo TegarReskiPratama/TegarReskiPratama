@@ -1,4 +1,4 @@
-"""Two small animated pixel glyphs for native GitHub headings."""
+"""Small animated pixel glyphs for native GitHub headings."""
 from PIL import Image, ImageDraw
 from dusk import ASSETS
 
@@ -23,6 +23,16 @@ def glyph(kind, frame):
         d.line((6,20,17,20),1,3)
         d.line((7,20,16,20),3)
         d.point((18,16),7)
+    elif kind=="activity":
+        heights=(5,6,9,12,14,14,12,9,6,5)
+        for i,color in enumerate((2,5,9)):
+            x=3+i*7
+            y=19-heights[(frame-2*i)%10]
+            d.rectangle((x-1,y-1,x+5,20),1)
+            d.rectangle((x,y,x+4,19),color)
+            d.line((x,y,x+4,y),7)
+        d.rectangle((1,20,23,21),1)
+        d.line((2,20,22,20),3)
     else:
         sheet=[1,1,1,0,-1,-2,-2,-2,-1,0][frame%10]
         d.rectangle((1,6,21,20),1)
@@ -42,7 +52,7 @@ def glyph(kind, frame):
 
 
 if __name__=="__main__":
-    for kind in ("terminal","folder"):
+    for kind in ("terminal","folder","activity"):
         seq=[glyph(kind,i) for i in range(10)]
         seq[0].save(ASSETS/(kind+".png"),transparency=0)
         seq[0].save(ASSETS/(kind+".gif"),save_all=True,append_images=seq[1:],
