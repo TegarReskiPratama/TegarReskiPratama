@@ -2,7 +2,7 @@
 import math
 import random
 from PIL import Image, ImageDraw
-from dusk import TAU, CREAM, gradient, sparkle, lettering, export, shade
+from dusk import TAU, CREAM, gradient, sparkle, lettering, export
 
 W, H = 220, 72
 
@@ -67,38 +67,41 @@ def lens(d,t):
     d.point((cx,cy-6),"#fff2d3")
 
 
-def backdrop(name):
-    img=Image.new('RGB',(W,H))
+def backdrop(name,compact):
+    width,height=(124,100) if compact else (W,H)
+    img=Image.new('RGB',(width,height))
     d=ImageDraw.Draw(img)
     if name=="prisma":
         tones=("#19163b","#382367","#5d3790","#8055a4","#6f438d","#a27ade")
     else:
         tones=("#0d1b37","#0b3550","#175478","#1a6981","#1f5b79","#48abb6")
-    gradient(img,[(0,tones[0]),(37,tones[1]),(H,tones[2])],3)
+    gradient(img,[(0,tones[0]),(37,tones[1]),(height,tones[2])],3)
     rng=random.Random(125)
     for _ in range(125):
-        px,py=rng.randrange(W),rng.randrange(H)
-        if 11<px<125 and 15<py<54:continue
+        px,py=rng.randrange(width),rng.randrange(height)
+        if compact and py>68:continue
+        if not compact and 11<px<125 and 15<py<54:continue
         d.point((px,py),rng.choice(tones[3:]))
     # Two layers of distant hills
     for index,c in enumerate((tones[3],tones[4])):
         h=0
-        for x in range(W):
+        for x in range(width):
             h=max(-2,min(2,h+rng.choice((-1,0,0,0,1))))
-            y=round(64+5*index+math.sin(.086*x+index)*3+math.cos(.14*x+.7)*2+h)
-            d.line((x,y,x,H),c)
+            y=round(height-8+5*index+math.sin(.086*x+index)*3+math.cos(.14*x+.7)*2+h)
+            d.line((x,y,x,height),c)
     if name=="prisma":
         title,desc,detail="PRISMA","MODEL PLAYGROUND","#f5c4ff"
     else:
         title,desc,detail="DERMALENS","EXPLAINABLE AI","#8ceadb"
-    lettering(d,14,23,title,"#12112c",2)
-    lettering(d,14,21,title,CREAM,2)
-    lettering(d,14,43,desc,detail)
+    x,y=((width-len(title)*12+2)//2,73) if compact else (14,21)
+    lettering(d,x,y+2,title,"#12112c",2)
+    lettering(d,x,y,title,CREAM,2)
+    if not compact:lettering(d,14,43,desc,detail)
     return img
 
 
-def frames(name):
-    background=backdrop(name)
+def frames(name,compact=False):
+    background=backdrop(name,compact)
     for i in range(36):
         t=i/36
         frame=background.copy()
@@ -106,11 +109,16 @@ def frames(name):
         for n,(x,y) in enumerate([(12,12),(124,29),(103,55),(59,8),(194,8),(131,60),(210,44)]):
             s=math.cos(TAU*(2*t+n*.25))
             sparkle(d,x,y,1 if s>.4 else 0,CREAM if s>.1 else "#b28cca")
-        if name=="prisma":prism(d,t)
-        else:lens(d,t)
+        art = prism if name=="prisma" else lens
+        if compact:
+            sprite=Image.new("RGBA",(W,H))
+            art(ImageDraw.Draw(sprite),t)
+            frame.paste(sprite,(-108,0),sprite)
+        else:art(d,t)
         yield frame
 
 
 if __name__=="__main__":
     for name in ("prisma","dermalens"):
         export(frames(name),name)
+        export(frames(name,compact=True),name+"-compact")

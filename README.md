@@ -3,25 +3,29 @@
   <img src="./assets/dusk.gif" width="100%" alt="cryptyx — Code. Learn. Build. Repeat. A train passes below a rooftop at sunset.">
 </picture>
 
-I'm **Tegar Reski Pratama**, an Informatics student at Universitas Muhammadiyah Malang. I work with images, Indonesian text, and time series.
+I'm **Tegar Reski Pratama**. I study Informatics at Universitas Muhammadiyah Malang and build machine learning tools.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://prisma-ml-tegar.streamlit.app/"><picture>
+        <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/prisma-compact.png">
+        <source media="(max-width: 690px)" srcset="./assets/prisma-compact.gif">
         <source media="(prefers-reduced-motion: reduce)" srcset="./assets/prisma.png">
         <img src="./assets/prisma.gif" width="100%" alt="Prisma · Open the model playground">
       </picture></a>
-      <p>Try four classifiers with hand gestures, product reviews, census data, and handwritten digits.</p>
-      <a href="https://prisma-ml-tegar.streamlit.app/"><strong>Try Prisma ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/TegarReskiPratama/prisma-ml">Source</a>
+      <p>Try four classifiers, from hand gestures to handwritten digits.</p>
+      <a href="https://prisma-ml-tegar.streamlit.app/"><strong>Live demo</strong></a> · <a href="https://github.com/TegarReskiPratama/prisma-ml">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://dermalens-umm.streamlit.app/"><picture>
+        <source media="(max-width: 690px) and (prefers-reduced-motion: reduce)" srcset="./assets/dermalens-compact.png">
+        <source media="(max-width: 690px)" srcset="./assets/dermalens-compact.gif">
         <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dermalens.png">
         <img src="./assets/dermalens.gif" width="100%" alt="DermaLens · Open the explainable AI dashboard">
       </picture></a>
-      <p>Inspect errors in skin image classification and compare Grad-CAM++, LIME, and SHAP.</p>
-      <a href="https://dermalens-umm.streamlit.app/"><strong>Explore DermaLens ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/TegarReskiPratama/dermalens-convnext-xai">Source</a>
+      <p>See which parts of a skin image influence a model’s prediction.</p>
+      <a href="https://dermalens-umm.streamlit.app/"><strong>Live demo</strong></a> · <a href="https://github.com/TegarReskiPratama/dermalens-convnext-xai">Code</a>
     </td>
   </tr>
 </table>
