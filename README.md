@@ -1,10 +1,10 @@
 # GitHub activity
 
-2025-12-21 to 2026-12-25 · 118 public contributions on 16 days.
+2025-12-21 to 2026-12-26 · 130 public contributions on 17 days.
 
 | Public repositories | Stars on original projects | Followers |
 |---:|---:|---:|
-| 15 | 1 | 2 |
+| 19 | 1 | 2 |
 
 ## Languages in public projects
 
@@ -12,8 +12,8 @@ Each project counts once per language. Forks and the profile repository are excl
 
 | Language | Projects | Bytes |
 |---|---:|---:|
+| Python | 9 | 189,335 |
 | Jupyter Notebook | 6 | 857,098 |
-| Python | 5 | 158,189 |
 | Dockerfile | 3 | 881 |
 | JavaScript | 2 | 188,652 |
 | CSS | 2 | 88,319 |
@@ -24,6 +24,7 @@ Each project counts once per language. Forks and the profile repository are excl
 
 | Date | Contributions |
 |---|---:|
+| 2026-12-26 | 12 |
 | 2026-12-23 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-21 | 1 |
