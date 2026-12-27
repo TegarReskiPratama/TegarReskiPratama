@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330" role="img">
-<title>130 contributions from 2025-12-21 to 2026-12-26</title>
+<title>132 contributions from 2025-12-28 to 2026-12-27</title>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#ccc9eb;font-weight:500;font-size:16px}</style>
 <defs>
 <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#251839"/><stop offset="1" stop-color="#131932"/></linearGradient>
 <rect id="cell" x="-7.5" y="-7.5" width="15" height="15" rx="2.8"/>
-<path id="course" d="M8,219 L44,219 L62,219 L62,183 L80,183 L98,183 L116,183 L134,183 L134,237 L152,237 L170,237 L188,237 L206,237 L206,201 L224,201 L242,201 L260,201 L278,201 L278,255 L296,255 L314,255 L332,255 L350,255 L350,219 L368,219 L386,219 L404,219 L422,219 L422,183 L440,183 L458,183 L476,183 L494,183 L494,273 L512,273 L512,165 L530,165 L530,219 L530,237 L548,237 L566,237 L566,201 L584,201 L602,201 L620,201 L638,201 L638,183 L656,183 L674,183 L692,183 L710,183 L710,237 L728,237 L746,237 L764,237 L764,219 L782,219 L782,201 L800,201 L818,201 L836,201 L854,201 L854,255 L872,255 L872,237 L872,219 L890,219 L908,219 L926,219 L944,219 L962,219 L962,237 L962,255 L962,273 L980,273 L980,219 L980,201 L980,183 L980,165 L1034,165"/>
+<path id="course" d="M8,219 L44,219 L62,219 L62,183 L80,183 L98,183 L116,183 L134,183 L134,237 L152,237 L170,237 L188,237 L206,237 L206,201 L224,201 L242,201 L260,201 L278,201 L278,255 L296,255 L314,255 L332,255 L350,255 L350,219 L368,219 L386,219 L404,219 L422,219 L422,183 L440,183 L458,183 L476,183 L476,273 L494,273 L494,165 L512,165 L512,219 L512,237 L530,237 L548,237 L566,237 L566,201 L584,201 L602,201 L620,201 L638,201 L638,183 L656,183 L674,183 L692,183 L710,183 L710,237 L728,237 L746,237 L746,219 L764,219 L782,219 L782,201 L800,201 L818,201 L836,201 L854,201 L854,219 L854,237 L872,237 L890,237 L908,237 L926,237 L926,219 L944,219 L944,237 L944,255 L944,273 L962,273 L962,219 L962,201 L962,183 L962,165 L980,165 L1034,165"/>
 <clipPath id="board"><rect x="26" y="147" width="972" height="144"/></clipPath>
 <path id="crunch" d="M-14 0h-5M14 0h5M0 -14v-5M0 14v5M10 10l3 3M-10 10l-3 3M10 -10l3 -3M-10 -10l-3 -3" stroke="#ffe397" stroke-width="2.6"/>
 </defs>
@@ -104,18 +104,18 @@
 <path fill="#117785" d="M18 11h1v1h2v1h2v1h-3v-1h-2Z"/>
 <path fill="#68e7bd" d="M19 11h2v1h2v1h-2v-1h-2Z"/>
 </g></g></g></g></g></g>
-<text x="55" y="143">Jan</text>
-<text x="145" y="143">Feb</text>
-<text x="217" y="143">Mar</text>
-<text x="289" y="143">Apr</text>
-<text x="361" y="143">May</text>
-<text x="451" y="143">Jun</text>
-<text x="523" y="143">Jul</text>
-<text x="595" y="143">Aug</text>
-<text x="685" y="143">Sep</text>
-<text x="757" y="143">Oct</text>
-<text x="847" y="143">Nov</text>
-<text x="919" y="143">Dec</text>
+<text x="37" y="143">Jan</text>
+<text x="127" y="143">Feb</text>
+<text x="199" y="143">Mar</text>
+<text x="271" y="143">Apr</text>
+<text x="343" y="143">May</text>
+<text x="433" y="143">Jun</text>
+<text x="505" y="143">Jul</text>
+<text x="577" y="143">Aug</text>
+<text x="667" y="143">Sep</text>
+<text x="739" y="143">Oct</text>
+<text x="829" y="143">Nov</text>
+<text x="901" y="143">Dec</text>
 <use href="#cell" x="44" y="165" fill="#323454"/>
 <use href="#cell" x="44" y="183" fill="#323454"/>
 <use href="#cell" x="44" y="201" fill="#323454"/>
@@ -291,29 +291,29 @@
 <use href="#cell" x="476" y="237" fill="#323454"/>
 <use href="#cell" x="476" y="255" fill="#323454"/>
 <use href="#cell" x="476" y="273" fill="#323454"/>
+<use href="#cell" x="476" y="273" fill="#9ef6c7"><title>2026-06-20 · 32</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.4245283;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="494" y="165" fill="#323454"/>
+<use href="#cell" x="494" y="165" fill="#2d929b"><title>2026-06-21 · 5</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.4905660;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="494" y="183" fill="#323454"/>
 <use href="#cell" x="494" y="201" fill="#323454"/>
 <use href="#cell" x="494" y="219" fill="#323454"/>
 <use href="#cell" x="494" y="237" fill="#323454"/>
 <use href="#cell" x="494" y="255" fill="#323454"/>
 <use href="#cell" x="494" y="273" fill="#323454"/>
-<use href="#cell" x="494" y="273" fill="#9ef6c7"><title>2026-06-20 · 32</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.4259259;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="512" y="165" fill="#323454"/>
-<use href="#cell" x="512" y="165" fill="#2d929b"><title>2026-06-21 · 5</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.4907407;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="512" y="183" fill="#323454"/>
 <use href="#cell" x="512" y="201" fill="#323454"/>
 <use href="#cell" x="512" y="219" fill="#323454"/>
+<use href="#cell" x="512" y="219" fill="#9ef6c7"><title>2026-07-01 · 22</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.5283019;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="512" y="237" fill="#323454"/>
+<use href="#cell" x="512" y="237" fill="#385e81"><title>2026-07-02 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.5377358;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="512" y="255" fill="#323454"/>
 <use href="#cell" x="512" y="273" fill="#323454"/>
 <use href="#cell" x="530" y="165" fill="#323454"/>
 <use href="#cell" x="530" y="183" fill="#323454"/>
 <use href="#cell" x="530" y="201" fill="#323454"/>
 <use href="#cell" x="530" y="219" fill="#323454"/>
-<use href="#cell" x="530" y="219" fill="#9ef6c7"><title>2026-07-01 · 22</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.5277778;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="530" y="237" fill="#323454"/>
-<use href="#cell" x="530" y="237" fill="#385e81"><title>2026-07-02 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.5370370;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="530" y="255" fill="#323454"/>
 <use href="#cell" x="530" y="273" fill="#323454"/>
 <use href="#cell" x="548" y="165" fill="#323454"/>
@@ -397,16 +397,16 @@
 <use href="#cell" x="746" y="183" fill="#323454"/>
 <use href="#cell" x="746" y="201" fill="#323454"/>
 <use href="#cell" x="746" y="219" fill="#323454"/>
+<use href="#cell" x="746" y="219" fill="#385e81"><title>2026-09-30 · 3</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7264151;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="746" y="237" fill="#323454"/>
+<use href="#cell" x="746" y="237" fill="#3bceb1"><title>2026-10-01 · 10</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7169811;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="746" y="255" fill="#323454"/>
 <use href="#cell" x="746" y="273" fill="#323454"/>
 <use href="#cell" x="764" y="165" fill="#323454"/>
 <use href="#cell" x="764" y="183" fill="#323454"/>
 <use href="#cell" x="764" y="201" fill="#323454"/>
 <use href="#cell" x="764" y="219" fill="#323454"/>
-<use href="#cell" x="764" y="219" fill="#385e81"><title>2026-09-30 · 3</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7222222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="764" y="237" fill="#323454"/>
-<use href="#cell" x="764" y="237" fill="#3bceb1"><title>2026-10-01 · 10</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.7129630;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="764" y="255" fill="#323454"/>
 <use href="#cell" x="764" y="273" fill="#323454"/>
 <use href="#cell" x="782" y="165" fill="#323454"/>
@@ -441,16 +441,16 @@
 <use href="#cell" x="854" y="183" fill="#323454"/>
 <use href="#cell" x="854" y="201" fill="#323454"/>
 <use href="#cell" x="854" y="219" fill="#323454"/>
+<use href="#cell" x="854" y="219" fill="#385e81"><title>2026-11-11 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8018868;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="854" y="237" fill="#323454"/>
+<use href="#cell" x="854" y="237" fill="#2d929b"><title>2026-11-12 · 7</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8113208;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="854" y="255" fill="#323454"/>
 <use href="#cell" x="854" y="273" fill="#323454"/>
 <use href="#cell" x="872" y="165" fill="#323454"/>
 <use href="#cell" x="872" y="183" fill="#323454"/>
 <use href="#cell" x="872" y="201" fill="#323454"/>
 <use href="#cell" x="872" y="219" fill="#323454"/>
-<use href="#cell" x="872" y="219" fill="#385e81"><title>2026-11-11 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8333333;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="872" y="237" fill="#323454"/>
-<use href="#cell" x="872" y="237" fill="#2d929b"><title>2026-11-12 · 7</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8240741;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="872" y="255" fill="#323454"/>
 <use href="#cell" x="872" y="273" fill="#323454"/>
 <use href="#cell" x="890" y="165" fill="#323454"/>
@@ -478,66 +478,61 @@
 <use href="#cell" x="944" y="183" fill="#323454"/>
 <use href="#cell" x="944" y="201" fill="#323454"/>
 <use href="#cell" x="944" y="219" fill="#323454"/>
+<use href="#cell" x="944" y="219" fill="#2d929b"><title>2026-12-16 · 4</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8679245;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="944" y="237" fill="#323454"/>
+<use href="#cell" x="944" y="237" fill="#3bceb1"><title>2026-12-17 · 10</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8773585;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="944" y="255" fill="#323454"/>
+<use href="#cell" x="944" y="255" fill="#2d929b"><title>2026-12-18 · 4</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8867925;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="944" y="273" fill="#323454"/>
+<use href="#cell" x="944" y="273" fill="#385e81"><title>2026-12-19 · 2</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8962264;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="962" y="165" fill="#323454"/>
+<use href="#cell" x="962" y="165" fill="#9ef6c7"><title>2026-12-20 · 14</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9622642;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="962" y="183" fill="#323454"/>
+<use href="#cell" x="962" y="183" fill="#385e81"><title>2026-12-21 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9528302;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="962" y="201" fill="#323454"/>
+<use href="#cell" x="962" y="201" fill="#385e81"><title>2026-12-22 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9433962;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="962" y="219" fill="#323454"/>
-<use href="#cell" x="962" y="219" fill="#2d929b"><title>2026-12-16 · 4</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8796296;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#cell" x="962" y="219" fill="#385e81"><title>2026-12-23 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9339623;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="962" y="237" fill="#323454"/>
-<use href="#cell" x="962" y="237" fill="#3bceb1"><title>2026-12-17 · 10</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8888889;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="962" y="255" fill="#323454"/>
-<use href="#cell" x="962" y="255" fill="#2d929b"><title>2026-12-18 · 4</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.8981481;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
 <use href="#cell" x="962" y="273" fill="#323454"/>
-<use href="#cell" x="962" y="273" fill="#385e81"><title>2026-12-19 · 2</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9074074;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#cell" x="962" y="273" fill="#9ef6c7"><title>2026-12-26 · 12</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9056604;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <use href="#cell" x="980" y="165" fill="#323454"/>
-<use href="#cell" x="980" y="165" fill="#9ef6c7"><title>2026-12-20 · 14</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9722222;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#cell" x="980" y="183" fill="#323454"/>
-<use href="#cell" x="980" y="183" fill="#385e81"><title>2026-12-21 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9629630;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#cell" x="980" y="201" fill="#323454"/>
-<use href="#cell" x="980" y="201" fill="#385e81"><title>2026-12-22 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9537037;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#cell" x="980" y="219" fill="#323454"/>
-<use href="#cell" x="980" y="219" fill="#385e81"><title>2026-12-23 · 1</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9444444;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#cell" x="980" y="237" fill="#323454"/>
-<use href="#cell" x="980" y="255" fill="#323454"/>
-<use href="#cell" x="980" y="273" fill="#323454"/>
-<use href="#cell" x="980" y="273" fill="#9ef6c7"><title>2026-12-26 · 12</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9166667;1" calcMode="discrete" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#cell" x="980" y="165" fill="#385e81"><title>2026-12-27 · 2</title><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.9716981;1" calcMode="discrete" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 <g clip-path="url(#board)">
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.52500s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.40000s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(0.640)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#9284df"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.63125s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.50625s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(0.730)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#a488f2"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.73750s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.61250s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(0.820)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#bc76de"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.84375s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.71875s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(0.910)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#d66dc1"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-4.95000s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.82500s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(1.000)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#f1749f"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-5.05625s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-4.93125s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(1.000)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#fc7f85"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-5.16250s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-5.03750s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(1.000)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#ff936b"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-5.26875s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-5.14375s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(1.000)">
 <rect x="-8" y="-8" width="16" height="16" rx="4" fill="#ffb368"/><path d="M-5 -5H4" stroke="white" opacity=".4" stroke-width="2.2"/>
 </g></g>
-<g><animateMotion dur="13.50000s" repeatCount="indefinite" begin="-5.37500s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
+<g><animateMotion dur="13.25000s" repeatCount="indefinite" begin="-5.25000s" rotate="auto" calcMode="paced"><mpath href="#course"/></animateMotion>
 <g transform="scale(1.000)">
 <path d="M8 0H15L18 3M15 0L18 -3" stroke="#ff7587" stroke-width="2" fill="none"/>
 <rect x="-10" y="-11" width="21" height="22" rx="6" fill="#ffb153" stroke="#281838" stroke-width="1.8"/>
@@ -545,23 +540,24 @@
 <path d="M-6 -7H0" stroke="#fff4c3" stroke-width="2"/>
 <path d="M4 -7V-3M4 3V7" stroke="#251638" stroke-width="3.8"/>
 </g></g>
-<use href="#crunch" x="494" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4258259;0.4259259;0.4474074;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="512" y="165" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4906407;0.4907407;0.5122222;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="530" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5276778;0.5277778;0.5492593;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="530" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5369370;0.5370370;0.5585185;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="764" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7221222;0.7222222;0.7437037;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="764" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7128630;0.7129630;0.7344444;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="872" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8332333;0.8333333;0.8548148;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="872" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8239741;0.8240741;0.8455556;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="962" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8795296;0.8796296;0.9011111;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="962" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8887889;0.8888889;0.9103704;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="962" y="255" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8980481;0.8981481;0.9196296;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="962" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9073074;0.9074074;0.9288889;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="980" y="165" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9721222;0.9722222;0.9937037;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="980" y="183" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9628630;0.9629630;0.9844444;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="980" y="201" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9536037;0.9537037;0.9751852;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="980" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9443444;0.9444444;0.9659259;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
-<use href="#crunch" x="980" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9165667;0.9166667;0.9381481;1" dur="13.50000s" repeatCount="indefinite" begin="-5.37500s"/></use>
+<use href="#crunch" x="476" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4244283;0.4245283;0.4464151;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="494" y="165" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4904660;0.4905660;0.5124528;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="512" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5282019;0.5283019;0.5501887;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="512" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.5376358;0.5377358;0.5596226;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="746" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7263151;0.7264151;0.7483019;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="746" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7168811;0.7169811;0.7388679;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="854" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8017868;0.8018868;0.8237736;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="854" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8112208;0.8113208;0.8332075;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="944" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8678245;0.8679245;0.8898113;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="944" y="237" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8772585;0.8773585;0.8992453;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="944" y="255" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8866925;0.8867925;0.9086792;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="944" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.8961264;0.8962264;0.9181132;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="962" y="165" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9621642;0.9622642;0.9841509;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="962" y="183" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9527302;0.9528302;0.9747170;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="962" y="201" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9432962;0.9433962;0.9652830;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="962" y="219" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9338623;0.9339623;0.9558491;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="962" y="273" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9055604;0.9056604;0.9275472;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
+<use href="#crunch" x="980" y="165" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.9715981;0.9716981;0.9935849;1" dur="13.25000s" repeatCount="indefinite" begin="-5.25000s"/></use>
 </g>
 <text x="37" y="307">Dec 2025 – Dec 2026</text>
 <text x="835" text-anchor="end" y="307">Less</text>

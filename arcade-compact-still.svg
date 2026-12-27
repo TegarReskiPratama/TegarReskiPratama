@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="427" viewBox="0 0 430 427" role="img">
-<title>130 contributions from 2025-12-21 to 2026-12-26</title>
+<title>132 contributions from 2025-12-28 to 2026-12-27</title>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#ccc9eb;font-weight:500;font-size:16px}</style>
 <defs>
 <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#251839"/><stop offset="1" stop-color="#131932"/></linearGradient>
 <rect id="cell" x="-5.5" y="-5.5" width="11" height="11" rx="2.8"/>
-<path id="course" d="M5,192 L33,192 L47,192 L47,164 L61,164 L75,164 L89,164 L103,164 L103,206 L117,206 L131,206 L145,206 L159,206 L159,178 L173,178 L187,178 L201,178 L215,178 L215,220 L229,220 L243,220 L257,220 L271,220 L271,192 L285,192 L299,192 L313,192 L327,192 L327,164 L341,164 L355,164 L369,164 L383,164 L383,234 L397,234 L397,150 L411,150 M19,290 L33,290 L33,332 L33,346 L47,346 L61,346 L61,318 L75,318 L89,318 L103,318 L117,318 L117,304 L131,304 L145,304 L159,304 L173,304 L173,346 L187,346 L201,346 L215,346 L215,332 L229,332 L229,318 L243,318 L257,318 L271,318 L285,318 L285,360 L299,360 L299,346 L299,332 L313,332 L327,332 L341,332 L355,332 L369,332 L369,346 L369,360 L369,374 L383,374 L383,332 L383,318 L383,304 L383,290 L425,290"/>
+<path id="course" d="M5,192 L33,192 L47,192 L47,164 L61,164 L75,164 L89,164 L103,164 L103,206 L117,206 L131,206 L145,206 L159,206 L159,178 L173,178 L187,178 L201,178 L215,178 L215,220 L229,220 L243,220 L257,220 L271,220 L271,192 L285,192 L299,192 L313,192 L327,192 L327,164 L341,164 L355,164 L369,164 L369,234 L383,234 L383,150 L397,150 L397,192 L397,206 L411,206 M19,346 L33,346 L47,346 L61,346 L61,318 L75,318 L89,318 L103,318 L117,318 L117,304 L131,304 L145,304 L159,304 L173,304 L173,346 L187,346 L201,346 L201,332 L215,332 L229,332 L229,318 L243,318 L257,318 L271,318 L285,318 L285,332 L285,346 L299,346 L313,346 L327,346 L341,346 L341,332 L355,332 L355,346 L355,360 L355,374 L369,374 L369,332 L369,318 L369,304 L369,290 L383,290 L425,290"/>
 <clipPath id="board"><rect x="19" y="136" width="392" height="112"/><rect x="19" y="276" width="392" height="112"/></clipPath>
 <path id="crunch" d="M-14 0h-5M14 0h5M0 -14v-5M0 14v5M10 10l3 3M-10 10l-3 3M10 -10l3 -3M-10 -10l-3 -3" stroke="#ffe397" stroke-width="2.6"/>
 </defs>
@@ -68,18 +68,17 @@
 <path fill="#117785" d="M18 11h1v1h2v1h2v1h-3v-1h-2Z"/>
 <path fill="#68e7bd" d="M19 11h2v1h2v1h-2v-1h-2Z"/>
 </g></g></g></g></g></g>
-<text x="42" y="132">Jan</text>
-<text x="112" y="132">Feb</text>
-<text x="168" y="132">Mar</text>
-<text x="224" y="132">Apr</text>
-<text x="280" y="132">May</text>
-<text x="350" y="132">Jun</text>
-<text x="28" y="272">Jul</text>
-<text x="84" y="272">Aug</text>
-<text x="154" y="272">Sep</text>
-<text x="210" y="272">Oct</text>
-<text x="280" y="272">Nov</text>
-<text x="336" y="272">Dec</text>
+<text x="28" y="132">Jan</text>
+<text x="98" y="132">Feb</text>
+<text x="154" y="132">Mar</text>
+<text x="210" y="132">Apr</text>
+<text x="266" y="132">May</text>
+<text x="336" y="132">Jun</text>
+<text x="70" y="272">Aug</text>
+<text x="140" y="272">Sep</text>
+<text x="196" y="272">Oct</text>
+<text x="266" y="272">Nov</text>
+<text x="322" y="272">Dec</text>
 <use href="#cell" x="33" y="150" fill="#323454"/>
 <use href="#cell" x="33" y="164" fill="#323454"/>
 <use href="#cell" x="33" y="178" fill="#323454"/>
@@ -255,29 +254,29 @@
 <use href="#cell" x="369" y="206" fill="#323454"/>
 <use href="#cell" x="369" y="220" fill="#323454"/>
 <use href="#cell" x="369" y="234" fill="#323454"/>
+<use href="#cell" x="369" y="234" fill="#9ef6c7"><title>2026-06-20 · 32</title></use>
 <use href="#cell" x="383" y="150" fill="#323454"/>
+<use href="#cell" x="383" y="150" fill="#2d929b"><title>2026-06-21 · 5</title></use>
 <use href="#cell" x="383" y="164" fill="#323454"/>
 <use href="#cell" x="383" y="178" fill="#323454"/>
 <use href="#cell" x="383" y="192" fill="#323454"/>
 <use href="#cell" x="383" y="206" fill="#323454"/>
 <use href="#cell" x="383" y="220" fill="#323454"/>
 <use href="#cell" x="383" y="234" fill="#323454"/>
-<use href="#cell" x="383" y="234" fill="#9ef6c7"><title>2026-06-20 · 32</title></use>
 <use href="#cell" x="397" y="150" fill="#323454"/>
-<use href="#cell" x="397" y="150" fill="#2d929b"><title>2026-06-21 · 5</title></use>
 <use href="#cell" x="397" y="164" fill="#323454"/>
 <use href="#cell" x="397" y="178" fill="#323454"/>
 <use href="#cell" x="397" y="192" fill="#323454"/>
+<use href="#cell" x="397" y="192" fill="#9ef6c7"><title>2026-07-01 · 22</title></use>
 <use href="#cell" x="397" y="206" fill="#323454"/>
+<use href="#cell" x="397" y="206" fill="#385e81"><title>2026-07-02 · 1</title></use>
 <use href="#cell" x="397" y="220" fill="#323454"/>
 <use href="#cell" x="397" y="234" fill="#323454"/>
 <use href="#cell" x="33" y="290" fill="#323454"/>
 <use href="#cell" x="33" y="304" fill="#323454"/>
 <use href="#cell" x="33" y="318" fill="#323454"/>
 <use href="#cell" x="33" y="332" fill="#323454"/>
-<use href="#cell" x="33" y="332" fill="#9ef6c7"><title>2026-07-01 · 22</title></use>
 <use href="#cell" x="33" y="346" fill="#323454"/>
-<use href="#cell" x="33" y="346" fill="#385e81"><title>2026-07-02 · 1</title></use>
 <use href="#cell" x="33" y="360" fill="#323454"/>
 <use href="#cell" x="33" y="374" fill="#323454"/>
 <use href="#cell" x="47" y="290" fill="#323454"/>
@@ -361,16 +360,16 @@
 <use href="#cell" x="201" y="304" fill="#323454"/>
 <use href="#cell" x="201" y="318" fill="#323454"/>
 <use href="#cell" x="201" y="332" fill="#323454"/>
+<use href="#cell" x="201" y="332" fill="#385e81"><title>2026-09-30 · 3</title></use>
 <use href="#cell" x="201" y="346" fill="#323454"/>
+<use href="#cell" x="201" y="346" fill="#3bceb1"><title>2026-10-01 · 10</title></use>
 <use href="#cell" x="201" y="360" fill="#323454"/>
 <use href="#cell" x="201" y="374" fill="#323454"/>
 <use href="#cell" x="215" y="290" fill="#323454"/>
 <use href="#cell" x="215" y="304" fill="#323454"/>
 <use href="#cell" x="215" y="318" fill="#323454"/>
 <use href="#cell" x="215" y="332" fill="#323454"/>
-<use href="#cell" x="215" y="332" fill="#385e81"><title>2026-09-30 · 3</title></use>
 <use href="#cell" x="215" y="346" fill="#323454"/>
-<use href="#cell" x="215" y="346" fill="#3bceb1"><title>2026-10-01 · 10</title></use>
 <use href="#cell" x="215" y="360" fill="#323454"/>
 <use href="#cell" x="215" y="374" fill="#323454"/>
 <use href="#cell" x="229" y="290" fill="#323454"/>
@@ -405,16 +404,16 @@
 <use href="#cell" x="285" y="304" fill="#323454"/>
 <use href="#cell" x="285" y="318" fill="#323454"/>
 <use href="#cell" x="285" y="332" fill="#323454"/>
+<use href="#cell" x="285" y="332" fill="#385e81"><title>2026-11-11 · 1</title></use>
 <use href="#cell" x="285" y="346" fill="#323454"/>
+<use href="#cell" x="285" y="346" fill="#2d929b"><title>2026-11-12 · 7</title></use>
 <use href="#cell" x="285" y="360" fill="#323454"/>
 <use href="#cell" x="285" y="374" fill="#323454"/>
 <use href="#cell" x="299" y="290" fill="#323454"/>
 <use href="#cell" x="299" y="304" fill="#323454"/>
 <use href="#cell" x="299" y="318" fill="#323454"/>
 <use href="#cell" x="299" y="332" fill="#323454"/>
-<use href="#cell" x="299" y="332" fill="#385e81"><title>2026-11-11 · 1</title></use>
 <use href="#cell" x="299" y="346" fill="#323454"/>
-<use href="#cell" x="299" y="346" fill="#2d929b"><title>2026-11-12 · 7</title></use>
 <use href="#cell" x="299" y="360" fill="#323454"/>
 <use href="#cell" x="299" y="374" fill="#323454"/>
 <use href="#cell" x="313" y="290" fill="#323454"/>
@@ -442,32 +441,27 @@
 <use href="#cell" x="355" y="304" fill="#323454"/>
 <use href="#cell" x="355" y="318" fill="#323454"/>
 <use href="#cell" x="355" y="332" fill="#323454"/>
+<use href="#cell" x="355" y="332" fill="#2d929b"><title>2026-12-16 · 4</title></use>
 <use href="#cell" x="355" y="346" fill="#323454"/>
+<use href="#cell" x="355" y="346" fill="#3bceb1"><title>2026-12-17 · 10</title></use>
 <use href="#cell" x="355" y="360" fill="#323454"/>
+<use href="#cell" x="355" y="360" fill="#2d929b"><title>2026-12-18 · 4</title></use>
 <use href="#cell" x="355" y="374" fill="#323454"/>
+<use href="#cell" x="355" y="374" fill="#385e81"><title>2026-12-19 · 2</title></use>
 <use href="#cell" x="369" y="290" fill="#323454"/>
+<use href="#cell" x="369" y="290" fill="#9ef6c7"><title>2026-12-20 · 14</title></use>
 <use href="#cell" x="369" y="304" fill="#323454"/>
+<use href="#cell" x="369" y="304" fill="#385e81"><title>2026-12-21 · 1</title></use>
 <use href="#cell" x="369" y="318" fill="#323454"/>
+<use href="#cell" x="369" y="318" fill="#385e81"><title>2026-12-22 · 1</title></use>
 <use href="#cell" x="369" y="332" fill="#323454"/>
-<use href="#cell" x="369" y="332" fill="#2d929b"><title>2026-12-16 · 4</title></use>
+<use href="#cell" x="369" y="332" fill="#385e81"><title>2026-12-23 · 1</title></use>
 <use href="#cell" x="369" y="346" fill="#323454"/>
-<use href="#cell" x="369" y="346" fill="#3bceb1"><title>2026-12-17 · 10</title></use>
 <use href="#cell" x="369" y="360" fill="#323454"/>
-<use href="#cell" x="369" y="360" fill="#2d929b"><title>2026-12-18 · 4</title></use>
 <use href="#cell" x="369" y="374" fill="#323454"/>
-<use href="#cell" x="369" y="374" fill="#385e81"><title>2026-12-19 · 2</title></use>
+<use href="#cell" x="369" y="374" fill="#9ef6c7"><title>2026-12-26 · 12</title></use>
 <use href="#cell" x="383" y="290" fill="#323454"/>
-<use href="#cell" x="383" y="290" fill="#9ef6c7"><title>2026-12-20 · 14</title></use>
-<use href="#cell" x="383" y="304" fill="#323454"/>
-<use href="#cell" x="383" y="304" fill="#385e81"><title>2026-12-21 · 1</title></use>
-<use href="#cell" x="383" y="318" fill="#323454"/>
-<use href="#cell" x="383" y="318" fill="#385e81"><title>2026-12-22 · 1</title></use>
-<use href="#cell" x="383" y="332" fill="#323454"/>
-<use href="#cell" x="383" y="332" fill="#385e81"><title>2026-12-23 · 1</title></use>
-<use href="#cell" x="383" y="346" fill="#323454"/>
-<use href="#cell" x="383" y="360" fill="#323454"/>
-<use href="#cell" x="383" y="374" fill="#323454"/>
-<use href="#cell" x="383" y="374" fill="#9ef6c7"><title>2026-12-26 · 12</title></use>
+<use href="#cell" x="383" y="290" fill="#385e81"><title>2026-12-27 · 2</title></use>
 <g clip-path="url(#board)">
 <g transform="translate(33,192)">
 <g transform="scale(0.498)">
